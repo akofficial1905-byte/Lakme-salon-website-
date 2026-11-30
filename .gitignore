@@ -1,0 +1,17 @@
+# dependencies & build output (Netlify rebuilds dist/)
+node_modules/
+dist/
+# local test output
+shots/
+lighthouse/
+.playwright-mcp/
+.taste-skill/
+# OS / editor / local settings
+.DS_Store
+.claude/settings.local.json
+.impeccable/
+# local AI tooling (not part of the website)
+.claude/
+skills-lock.json
+.design-system/
+design-system/

@@ -1,0 +1,18 @@
+{
+  "name": "lakmee-salon-ballia",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "media": "node tools/media.mjs",
+    "build": "node tools/build.mjs",
+    "serve": "npx serve dist -l 4321"
+  },
+  "devDependencies": {
+    "ffmpeg-static": "^5.3.0",
+    "playwright": "^1.49.1",
+    "sharp": "^0.35.6"
+  },
+  "allowScripts": {
+    "ffmpeg-static@5.3.0": true
+  }
+}

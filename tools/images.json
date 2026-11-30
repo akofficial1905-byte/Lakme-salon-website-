@@ -1,0 +1,629 @@
+{
+ "_note": "Source photo -> SEO file name + alt text. Run `npm run media` after editing. Widths larger than the source are skipped.",
+ "images": [
+  {
+   "slug": "bridal-makeup-ballia-hero",
+   "src": "assets/instagram/18-post-DUuys7bkgQq.jpg",
+   "alt": "Bride with HD bridal makeup, maang tikka and nath at Lakmee Salon Ballia",
+   "widths": [
+    480,
+    720,
+    1080,
+    1440
+   ]
+  },
+  {
+   "slug": "bridal-makeup-ballia-red-lehenga",
+   "src": "PHOTO-2026-11-30-10-37-23 2.jpg",
+   "alt": "Bride in a red lehenga after bridal makeup and hairstyling in Ballia"
+  },
+  {
+   "slug": "bridal-makeup-ballia-studio-portrait",
+   "src": "PHOTO-2026-11-30-10-37-22 2.jpg",
+   "alt": "Bridal makeup with soft glam eyes and red lehenga, Lakmee Salon Ballia"
+  },
+  {
+   "slug": "bridal-eye-makeup-closeup-ballia",
+   "src": "PHOTO-2026-11-30-10-37-33 2.jpg",
+   "alt": "Close-up of bridal eye makeup with long lashes and nath"
+  },
+  {
+   "slug": "bridal-makeup-ballia-smile",
+   "src": "WhatsApp Image 2026-11-30 at 10.21.29.jpeg",
+   "alt": "Smiling bride after HD makeup and dupatta setting in Ballia"
+  },
+  {
+   "slug": "bridal-makeup-ballia-traditional",
+   "src": "PHOTO-2026-11-30-10-37-36 2.jpg",
+   "alt": "Traditional bridal look with kundan jewellery and mehndi"
+  },
+  {
+   "slug": "bridal-makeup-ballia-kaleere",
+   "src": "PHOTO-2026-11-30-10-37-35 3.jpg",
+   "alt": "Bride showing mehndi and kaleere after bridal makeup"
+  },
+  {
+   "slug": "bridal-makeup-closeup-gold-jewellery",
+   "src": "PHOTO-2026-11-30-10-37-22 3.jpg",
+   "alt": "Bridal makeup close-up with gold jewellery and maroon lips"
+  },
+  {
+   "slug": "bride-makeup-ballia-01",
+   "src": "assets/instagram/00-post-DYOoWXqElkl.jpg",
+   "alt": "Bride in red lehenga with bridal makeup by Lakmee Salon Ballia"
+  },
+  {
+   "slug": "bride-makeup-ballia-02",
+   "src": "assets/instagram/07-post-DWIjLmtEoSP.jpg",
+   "alt": "Bridal makeup and dupatta draping on a red lehenga"
+  },
+  {
+   "slug": "bride-makeup-ballia-03",
+   "src": "assets/instagram/12-post-DVY6XtYEvRT.jpg",
+   "alt": "Happy bride with airbrush makeup and green kundan necklace"
+  },
+  {
+   "slug": "bride-makeup-ballia-04",
+   "src": "assets/instagram/33-post-DSOhnavkm2l.jpg",
+   "alt": "Bride in red with HD makeup, maang tikka and nath"
+  },
+  {
+   "slug": "bride-makeup-ballia-05",
+   "src": "assets/instagram/35-post-DSJsFx3EnYW.jpg",
+   "alt": "Bridal makeup close-up with matha patti and soft glam eyes"
+  },
+  {
+   "slug": "bridal-mehndi-jewellery-detail",
+   "src": "assets/instagram/10-post-DVllaTjjHMU.jpg",
+   "alt": "Bride's mehndi hands, rings and nath in a detail shot"
+  },
+  {
+   "slug": "bride-makeup-ballia-06",
+   "src": "assets/instagram/11-post-DVk7QVYkq1G.jpg",
+   "alt": "Bride in pink lehenga with dewy bridal makeup"
+  },
+  {
+   "slug": "bride-makeup-ballia-07",
+   "src": "assets/instagram/16-post-DVDy0Kaklwe.jpg",
+   "alt": "Seated bride in red lehenga after bridal makeup"
+  },
+  {
+   "slug": "bridal-hairstyle-roses-bun",
+   "src": "assets/instagram/26-post-DTPpi1lkkyy.jpg",
+   "alt": "Bridal bun hairstyle with red and white roses and matha patti"
+  },
+  {
+   "slug": "bride-makeup-ballia-08",
+   "src": "assets/gbp/21.jpg",
+   "alt": "Bride with heavy kundan jewellery and HD makeup"
+  },
+  {
+   "slug": "bride-makeup-ballia-09",
+   "src": "assets/gbp/55.jpg",
+   "alt": "Bride with red dupatta and soft bridal glam"
+  },
+  {
+   "slug": "bride-makeup-ballia-10",
+   "src": "assets/gbp/29.jpg",
+   "alt": "Bridal portrait with red dupatta and gold jewellery"
+  },
+  {
+   "slug": "engagement-makeup-ballia-gold-gown",
+   "src": "assets/instagram/03-post-DXCjHDpkq_f.jpg",
+   "alt": "Engagement makeup and curls with a golden gown"
+  },
+  {
+   "slug": "engagement-makeup-ballia-gold-lehenga",
+   "src": "assets/instagram/04-reel-DXCh2sgkshK.jpg",
+   "alt": "Engagement look with soft curls and golden lehenga"
+  },
+  {
+   "slug": "party-makeup-ballia-ivory",
+   "src": "assets/instagram/02-post-DXrfxmtkoEH.jpg",
+   "alt": "Party makeup and hairstyle with an ivory embellished outfit"
+  },
+  {
+   "slug": "party-makeup-ballia-red-gown",
+   "src": "assets/instagram/19-post-DUhloV2EoT7.jpg",
+   "alt": "Party makeup with curly hair and a red gown"
+  },
+  {
+   "slug": "party-makeup-ballia-teal",
+   "src": "assets/instagram/20-post-DUdR_P6Ensz.jpg",
+   "alt": "Reception makeup with teal lehenga and dupatta"
+  },
+  {
+   "slug": "engagement-makeup-ballia-blue-lehenga",
+   "src": "assets/instagram/25-post-DTS8ge8EtK_.jpg",
+   "alt": "Engagement makeup with a sky-blue lehenga outdoors"
+  },
+  {
+   "slug": "engagement-makeup-ballia-pink",
+   "src": "WhatsApp Image 2026-11-30 at 10.22.42.jpeg",
+   "alt": "Engagement makeup with pink lehenga and mehndi"
+  },
+  {
+   "slug": "engagement-makeup-ballia-bangles",
+   "src": "WhatsApp Image 2026-11-30 at 10.22.43.jpeg",
+   "alt": "Engagement look showing bangles, mehndi and smokey eyes"
+  },
+  {
+   "slug": "party-makeup-ballia-saree",
+   "src": "WhatsApp Image 2026-11-30 at 10.22.46.jpeg",
+   "alt": "Party makeup with a silk saree and choker"
+  },
+  {
+   "slug": "hair-blowdry-curls-ballia",
+   "src": "WhatsApp Image 2026-11-30 at 10.21.30.jpeg",
+   "alt": "Blow-dry with soft curls on medium hair at the salon"
+  },
+  {
+   "slug": "hair-colour-copper-balayage-ballia",
+   "src": "assets/gbp/01.jpg",
+   "alt": "Copper balayage hair colour with a layered cut"
+  },
+  {
+   "slug": "hair-colour-caramel-waves-ballia",
+   "src": "assets/gbp/16.jpg",
+   "alt": "Caramel highlights styled in loose waves"
+  },
+  {
+   "slug": "hair-colour-copper-layers",
+   "src": "assets/gbp/43.jpg",
+   "alt": "Copper hair colour with layered haircut, back view"
+  },
+  {
+   "slug": "hair-smoothening-result-ballia",
+   "src": "assets/gbp/30.jpg",
+   "alt": "Smooth, shiny long hair after a smoothening treatment"
+  },
+  {
+   "slug": "bridal-hairstyle-flowers",
+   "src": "assets/gbp/04.jpg",
+   "alt": "Bridal open hairstyle with flowers and curls"
+  },
+  {
+   "slug": "bridal-braid-roses",
+   "src": "assets/gbp/37.jpg",
+   "alt": "Bridal braid decorated with pink roses"
+  },
+  {
+   "slug": "bridal-braid-gajra",
+   "src": "assets/gbp/38.jpg",
+   "alt": "Bridal braid with red roses and baby's breath"
+  },
+  {
+   "slug": "nail-extensions-ballia",
+   "src": "assets/gbp/07.jpg",
+   "alt": "Nude nail extensions with a glossy finish"
+  },
+  {
+   "slug": "groom-makeup-ballia",
+   "src": "assets/gbp/56.jpg",
+   "alt": "Groom makeup and hairstyling for a wedding in Ballia"
+  },
+  {
+   "slug": "groom-grooming-sherwani",
+   "src": "assets/gbp/57.jpg",
+   "alt": "Groom in an ivory sherwani after grooming at the salon"
+  },
+  {
+   "slug": "makeup-before-after-ballia",
+   "src": "assets/gbp/35.jpg",
+   "alt": "Before and after bridal makeup at Lakmee Salon Ballia"
+  },
+  {
+   "slug": "makeup-before-after-ballia-2",
+   "src": "assets/gbp/26.jpg",
+   "alt": "Before and after HD makeup transformation"
+  },
+  {
+   "slug": "lakmee-salon-ballia-storefront",
+   "src": "assets/gbp/00.jpg",
+   "alt": "Lakmee Salon Ballia unisex salon entrance at Naya Chowk"
+  },
+  {
+   "slug": "lakmee-salon-ballia-interior",
+   "src": "assets/gbp/02.jpg",
+   "alt": "Inside Lakmee Salon Ballia: styling chairs and mirrors"
+  },
+  {
+   "slug": "lakmee-salon-ballia-interior-2",
+   "src": "assets/gbp/59.jpg",
+   "alt": "Salon floor with cutting stations at Lakmee Salon Ballia"
+  },
+  {
+   "slug": "hair-styling-at-work",
+   "src": "WhatsApp Image 2026-11-30 at 10.21.44.jpeg",
+   "alt": "Stylist finishing a blow-dry at the salon"
+  },
+  {
+   "slug": "offer-haircut-499",
+   "src": "assets/posters/haircut-offer-499.jpg",
+   "alt": "Haircut offer poster: haircut at just Rs 499",
+   "widths": [
+    480,
+    720,
+    960
+   ],
+   "raw": true
+  },
+  {
+   "slug": "rashmi-kumari-owner-lakmee-salon-ballia",
+   "src": "OWNER.jpeg",
+   "alt": "Rashmi Kumari, owner of Lakmee Salon Ballia, receiving her makeup course certificate at Triloki Prasad Academy",
+   "widths": [
+    480,
+    720
+   ]
+  },
+  {
+   "slug": "rashmi-kumari-makeup-training",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.27.jpeg",
+   "alt": "Rashmi Kumari applying bridal makeup during her Triloki Prasad Academy training",
+   "widths": [
+    480,
+    720
+   ]
+  },
+  {
+   "slug": "rashmi-kumari-certificate-ceremony",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.30.jpeg",
+   "alt": "Rashmi Kumari with her makeup certificate and a bride at the academy",
+   "widths": [
+    480,
+    720
+   ]
+  },
+  {
+   "slug": "offer-bridal-packages",
+   "src": "PHOTO-2026-11-30-12-58-57.jpg",
+   "alt": "Bridal makeup packages from Rs 9,999 to Rs 24,999 with free party makeup on airbrush",
+   "widths": [
+    480,
+    720,
+    1024
+   ],
+   "raw": true
+  },
+  {
+   "slug": "bridal-makeup-ballia-maroon-velvet",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.41.jpeg",
+   "alt": "Bride in maroon velvet lehenga with kundan jewellery and HD makeup"
+  },
+  {
+   "slug": "bridal-makeup-ballia-pink-dupatta",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.42.jpeg",
+   "alt": "Bride in pink lehenga with braid, kaleere and bridal makeup"
+  },
+  {
+   "slug": "bridal-makeup-ballia-kundan-closeup",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.43.jpeg",
+   "alt": "Bridal makeup close-up with kundan necklace and matha patti"
+  },
+  {
+   "slug": "party-makeup-ballia-golden-lehenga",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.35.jpeg",
+   "alt": "Party makeup with a golden embellished lehenga"
+  },
+  {
+   "slug": "engagement-makeup-ballia-roses",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.36.jpeg",
+   "alt": "Engagement look with roses in the bun and a lilac lehenga"
+  },
+  {
+   "slug": "reception-makeup-ballia-purple",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.40.jpeg",
+   "alt": "Reception makeup holding a yellow rose, purple outfit"
+  },
+  {
+   "slug": "party-makeup-ballia-saree-curls",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.44.jpeg",
+   "alt": "Party makeup with pink silk saree and open curls"
+  },
+  {
+   "slug": "party-makeup-ballia-friends",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.45.jpeg",
+   "alt": "Two guests with party makeup for a wedding"
+  },
+  {
+   "slug": "party-makeup-ballia-gold-saree",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.46.jpeg",
+   "alt": "Wedding guest makeup with a gold tissue saree"
+  },
+  {
+   "slug": "party-makeup-ballia-pink-saree",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.32.jpeg",
+   "alt": "Party makeup with a pink saree and open waves"
+  },
+  {
+   "slug": "mehndi-nail-art-ballia",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.33.jpeg",
+   "alt": "Nail art with glitter tips on mehndi hands"
+  },
+  {
+   "slug": "bridal-nail-extensions-ballia",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.34.jpeg",
+   "alt": "Bridal nail extensions with stone art and mehndi"
+  },
+  {
+   "slug": "bridal-pedicure-toe-nail-art",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.31.jpeg",
+   "alt": "Bridal pedicure with red nail art and toe rings"
+  },
+  {
+   "slug": "groom-makeup-ballia-ivory-sherwani",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.47.jpeg",
+   "alt": "Groom makeup and styling with an ivory sherwani"
+  },
+  {
+   "slug": "groom-grooming-ballia-seated",
+   "src": "WhatsApp Image 2026-11-30 at 12.57.48.jpeg",
+   "alt": "Groom ready after hair styling and grooming"
+  },
+  {
+   "slug": "mens-skin-fade-haircut-ballia",
+   "src": "assets/instagram-more/092-reel-DLgjeetpyuw.jpg",
+   "alt": "Skin fade haircut with a textured top and sharp beard line at the men's section"
+  },
+  {
+   "slug": "mens-beard-styling-ballia",
+   "src": "assets/instagram-more/083-post-DLwv13wpKwD.jpg",
+   "alt": "Beard shaping and styling for men at Lakmee Salon Ballia"
+  },
+  {
+   "slug": "mens-side-fade-haircut",
+   "src": "assets/instagram-more/201-post-DE8y_q6Iqlw.jpg",
+   "alt": "Men's side fade haircut in progress"
+  },
+  {
+   "slug": "mens-undercut-styling",
+   "src": "assets/instagram-more/209-post-DESQ-gwpdHT.jpg",
+   "alt": "Men's undercut with a styled top, back view"
+  },
+  {
+   "slug": "mens-haircut-styling-ballia",
+   "src": "assets/instagram-more/206-post-DEkaQUTT3_R.jpg",
+   "alt": "Men's haircut and styling at the salon"
+  },
+  {
+   "slug": "groom-look-ballia-sherwani",
+   "src": "assets/instagram-more/112-post-DKcn_xQTWmR.jpg",
+   "alt": "Groom ready in an ivory sherwani after grooming"
+  },
+  {
+   "slug": "mens-beard-grooming-ballia",
+   "src": "assets/instagram-more/109-reel-DKxNzmyzkIh.jpg",
+   "alt": "Men's beard grooming and hairstyle"
+  },
+  {
+   "slug": "mens-facial-ballia",
+   "src": "assets/instagram-more/126-reel-DJrccXGpAjh.jpg",
+   "alt": "Men's facial massage at the salon"
+  },
+  {
+   "slug": "mens-section-lakmee-salon-ballia",
+   "src": "assets/instagram-more/224-post-DDxHAuizkgs.jpg",
+   "alt": "Men's section barber chair at Lakmee Salon Ballia"
+  },
+  {
+   "slug": "kids-haircut-ballia",
+   "src": "assets/instagram-more/104-reel-DK9BDFxJCpB.jpg",
+   "alt": "Kid's haircut at the salon"
+  },
+  {
+   "slug": "hair-colour-copper-red-ballia",
+   "src": "assets/instagram-more/061-post-DNXycm1JwoH.jpg",
+   "alt": "Copper red hair colour with soft waves"
+  },
+  {
+   "slug": "hair-colour-red-streaks",
+   "src": "assets/instagram-more/084-reel-DLu8V3xpgo5.jpg",
+   "alt": "Red streak highlights on dark hair"
+  },
+  {
+   "slug": "hair-colour-caramel-balayage-curls",
+   "src": "assets/instagram-more/113-reel-DKaAzhwTuHu.jpg",
+   "alt": "Caramel balayage with glossy curls"
+  },
+  {
+   "slug": "hair-colour-copper-curls",
+   "src": "assets/instagram-more/145-post-DJHi_2Es7WZ.jpg",
+   "alt": "Copper highlights styled in curls"
+  },
+  {
+   "slug": "hair-colour-ash-brown-waves",
+   "src": "assets/instagram-more/150-post-DI7_JYTMU4e.jpg",
+   "alt": "Ash brown hair colour with loose waves"
+  },
+  {
+   "slug": "hair-colour-burgundy-ballia",
+   "src": "assets/instagram-more/158-post-DIwXpshN_Vw.jpg",
+   "alt": "Burgundy global hair colour"
+  },
+  {
+   "slug": "hair-colour-copper-bob",
+   "src": "assets/instagram-more/164-post-DIb0VR2s7aR.jpg",
+   "alt": "Copper hair colour on a layered bob"
+  },
+  {
+   "slug": "hair-smoothening-sleek-ballia",
+   "src": "assets/instagram-more/165-reel-DHqibqwJTa6.jpg",
+   "alt": "Sleek straight hair after smoothening"
+  },
+  {
+   "slug": "hair-keratin-ash-straight",
+   "src": "assets/instagram-more/171-reel-DGqpr1NzXYW.jpg",
+   "alt": "Glossy straight hair after keratin treatment"
+  },
+  {
+   "slug": "hair-straightening-result-ballia",
+   "src": "assets/instagram-more/297-post-DATlsWIzIj8.jpg",
+   "alt": "Poker-straight shiny hair after straightening"
+  },
+  {
+   "slug": "bridal-makeup-ballia-nath-closeup",
+   "src": "assets/instagram-more/008-post-DZ-QxyXkiae.jpg",
+   "alt": "Bridal makeup close-up with nath and red dupatta"
+  },
+  {
+   "slug": "party-makeup-ballia-pink-lehenga",
+   "src": "assets/instagram-more/051-post-DOKcUTNkkMm.jpg",
+   "alt": "Party makeup with soft curls and a pink lehenga"
+  },
+  {
+   "slug": "bridal-makeup-ballia-orange-saree",
+   "src": "assets/instagram-more/052-post-DOEGEo5ktuo.jpg",
+   "alt": "Bridal makeup with an orange silk saree and gold jewellery"
+  },
+  {
+   "slug": "bridal-makeup-ballia-kundan",
+   "src": "assets/instagram-more/140-post-DJLYNQ-sEKF.jpg",
+   "alt": "Bridal makeup with kundan jewellery and matha patti"
+  },
+  {
+   "slug": "bridal-makeup-ballia-red-bride",
+   "src": "assets/instagram-more/141-post-DJIhhq_zVB3.jpg",
+   "alt": "Bride in red with HD makeup and kaleere"
+  },
+  {
+   "slug": "bridal-makeup-ballia-smile-2",
+   "src": "assets/instagram-more/159-post-DIsqTaHJbta.jpg",
+   "alt": "Smiling bride with soft glam makeup"
+  },
+  {
+   "slug": "engagement-makeup-ballia-soft-glam",
+   "src": "assets/instagram-more/161-post-DIb2iFDM8Qu.jpg",
+   "alt": "Engagement soft-glam makeup with open hair"
+  },
+  {
+   "slug": "party-makeup-ballia-olive-saree",
+   "src": "assets/instagram-more/163-post-DIb1nPZTbhY.jpg",
+   "alt": "Party makeup with an olive silk saree"
+  },
+  {
+   "slug": "bridal-makeup-ballia-orange",
+   "src": "assets/instagram-more/191-post-DFcGYyUpuzu.jpg",
+   "alt": "Bride in orange with traditional makeup"
+  },
+  {
+   "slug": "bridal-makeup-ballia-gold-jewellery",
+   "src": "assets/instagram-more/197-post-DFIZalWM-rw.jpg",
+   "alt": "Bridal makeup with heavy gold jewellery"
+  },
+  {
+   "slug": "bridal-makeup-ballia-bold-eyes",
+   "src": "assets/instagram-more/199-post-DFHOX1MzeIU.jpg",
+   "alt": "Bridal makeup with bold eyes and nath"
+  },
+  {
+   "slug": "bridal-makeup-ballia-saree",
+   "src": "assets/instagram-more/203-post-DE2LkYqMJKJ.jpg",
+   "alt": "Bridal makeup with a silk saree and gold set"
+  },
+  {
+   "slug": "engagement-makeup-ballia-ivory",
+   "src": "assets/instagram-more/204-post-DEwqMplJP0y.jpg",
+   "alt": "Engagement makeup with an ivory outfit"
+  },
+  {
+   "slug": "bridal-makeup-ballia-rajputi",
+   "src": "assets/instagram-more/225-post-DDwSQAcJMZM.jpg",
+   "alt": "Bride in a rajputi poshak with bridal makeup"
+  },
+  {
+   "slug": "bridal-bun-flowers-ballia",
+   "src": "assets/instagram-more/195-post-DFIZhEkMFbY.jpg",
+   "alt": "Bridal bun decorated with fresh flowers"
+  },
+  {
+   "slug": "bridal-bun-gajra",
+   "src": "assets/instagram-more/196-post-DFIZeWvsJ57.jpg",
+   "alt": "Bridal bun with gajra and baby's breath"
+  },
+  {
+   "slug": "bridal-open-curls-flowers",
+   "src": "assets/instagram-more/214-post-DEDFCKpz9JU.jpg",
+   "alt": "Bridal open curls with roses and baby's breath"
+  },
+  {
+   "slug": "bridal-curls-babys-breath",
+   "src": "assets/instagram-more/219-post-DEDFl8zT3eV.jpg",
+   "alt": "Bridal curls with baby's breath flowers"
+  },
+  {
+   "slug": "bridal-braid-crystal-pins",
+   "src": "assets/instagram-more/230-post-DDe9JfZTg7T.jpg",
+   "alt": "Bridal braid with crystal hair pins"
+  },
+  {
+   "slug": "nail-art-pink-ballia",
+   "src": "assets/instagram-more/258-post-DBoqDldzpCi.jpg",
+   "alt": "Pink nail art and extensions"
+  },
+  {
+   "slug": "nail-extensions-glitter",
+   "src": "assets/instagram-more/260-post-DBopyYBTYlo.jpg",
+   "alt": "Glitter nail extensions"
+  },
+  {
+   "slug": "bridal-nail-art-mehndi",
+   "src": "assets/instagram-more/276-post-DBOanc1Nmls.jpg",
+   "alt": "Bridal nail art on mehndi hands"
+  },
+  {
+   "slug": "rashmi-kumari-ehs-hairdressing-certificate",
+   "src": "assets/instagram-more/062-post-DNVUxCyJAkJ.jpg",
+   "alt": "Rashmi Kumari receiving her certificate from Esskay Hairdressing School (EHS)"
+  },
+  {
+   "slug": "bridal-nail-art-pink-glitter",
+   "src": "nail art.jpeg",
+   "alt": "Bridal nail art with pink glitter tips and bow charms on mehndi hands"
+  }
+ ],
+ "videos": [
+  {
+   "slug": "bridal-entry-ballia",
+   "src": "WhatsApp Video 2026-11-30 at 10.21.43.mp4",
+   "start": 0,
+   "dur": 14
+  },
+  {
+   "slug": "hair-colour-reveal-ballia",
+   "src": "WhatsApp Video 2026-11-30 at 10.22.41.mp4",
+   "start": 16,
+   "dur": 12
+  },
+  {
+   "slug": "mens-skin-fade-reel",
+   "src": "assets/videos/reel-mens-fade.webm",
+   "start": 0,
+   "dur": 20
+  },
+  {
+   "slug": "mens-beard-grooming-reel",
+   "src": "assets/videos/reel-mens-beard.webm",
+   "start": 0,
+   "dur": 20
+  },
+  {
+   "slug": "hair-colour-red-streaks-reel",
+   "src": "assets/videos/reel-hair-red-streaks.webm",
+   "start": 0,
+   "dur": 20
+  },
+  {
+   "slug": "hair-colour-caramel-balayage-reel",
+   "src": "assets/videos/reel-hair-caramel-balayage.webm",
+   "start": 0,
+   "dur": 20
+  },
+  {
+   "slug": "bridal-makeup-reveal-reel",
+   "src": "assets/videos/reel-bridal-reveal.webm",
+   "start": 0,
+   "dur": 20
+  }
+ ]
+}
