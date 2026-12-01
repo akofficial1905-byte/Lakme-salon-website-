@@ -2,7 +2,7 @@ import { pic, waBtn, callBtn, crumbs } from "../lib.mjs";
 import { biz, prices, inr, wa } from "../site.mjs";
 
 const C = crumbs([["/offers/", "Offers"]]);
-const book = (what) => wa(`Hi Lakmee Salon Ballia, I'd like to book this offer: ${what}. Please share an available slot.`);
+const book = (what) => wa(`Hi Lakme Salon Ballia, I'd like to book this offer: ${what}. Please share an available slot.`);
 const isAir = (n) => /airbrush/i.test(n);
 
 /** One deal card. was = regular price if known (only real figures from the salon's posters). */
@@ -33,7 +33,7 @@ const texCards = prices.hairTexture.map(([n, p], i) => deal({ tag: "Hair", name:
 export default {
   route: "/offers/",
   title: "Salon Offers Ballia: Haircut ₹499, Bridal from ₹9,999",
-  description: "Current offers at Lakmee Salon Ballia: women's haircut ₹499, men's packages from ₹499, waxing combos ₹1,050, bridal from ₹9,999 with free party makeup.",
+  description: "Current offers at Lakme Salon Ballia: women's haircut ₹499, men's packages from ₹499, waxing combos ₹1,050, bridal from ₹9,999 with free party makeup.",
   og: "offers",
   ld: [C.ld, { "@context": "https://schema.org", "@type": "OfferCatalog", name: `${biz.name} current offers`, itemListElement: [
     ...prices.bridal.map(([n, p]) => ({ "@type": "Offer", name: `Bridal ${n}`, price: p, priceCurrency: "INR" })),

@@ -4,7 +4,7 @@ import { menMenu } from "../menu.mjs";
 
 const C = crumbs([["/mens-salon-ballia/", "Men's salon"]]);
 const M = menuHTML(menMenu, "men");
-const book = (t) => wa(`Hi Lakmee Salon Ballia, I'd like to book (men): ${t}. Please share an available slot.`);
+const book = (t) => wa(`Hi Lakme Salon Ballia, I'd like to book (men): ${t}. Please share an available slot.`);
 const vid = (slug, label) => { const v = media.videos[slug]; return v ? `<figure class="m-reel"><video controls muted playsinline preload="none" width="${v.w}" height="${v.h}" poster="/img/${slug}-poster.webp" aria-label="${label}"><source src="/video/${slug}.mp4" type="video/mp4"></video></figure>` : ""; };
 const F = faq([
   ["Is there a men's salon in Ballia near Naya Chowk?", `Yes. ${biz.name} at Naya Chowk, opposite Ramlila Maidan, has a separate men's section for haircuts, fades, beard grooming, colour, hair spa, de-tan and groom makeup.`],
@@ -19,7 +19,7 @@ const heroImg = media.images["mens-skin-fade-haircut-ballia"];
 
 export default {
   route: "/mens-salon-ballia/",
-  title: "Men's Salon in Ballia | Haircut ₹200, Beard, Fade | Lakmee",
+  title: "Men's Salon in Ballia | Haircut ₹200, Beard, Fade | Lakme",
   description: "Men's salon at Naya Chowk, Ballia: haircut from ₹200, fades, beard trim & styling, hair colour, hair spa, de-tan and groom makeup. Full men's price list.",
   og: "blog-mens-salon-ballia-grooming-guide",
   bodyClass: "theme-men",

@@ -1,4 +1,4 @@
-# Lakmee Salon Ballia website
+# Lakme Salon Ballia website
 
 A static, mobile-first website: plain HTML and CSS, about 2 KB of JavaScript, self-hosted fonts and AVIF/WebP images. The build output is in `dist/`.
 

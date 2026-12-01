@@ -224,7 +224,7 @@ ${visit}`,
 P({
   slug: "mens-salon-ballia-grooming-guide",
   title: "Men's Salon in Ballia: Haircut, Beard, Hair Spa & Groom",
-  description: "Men's salon guide for Ballia: haircut ₹200, beard ₹100, de-tan, hair spa, colour and groom makeup at Lakmee unisex salon, Naya Chowk. Prices & tips.",
+  description: "Men's salon guide for Ballia: haircut ₹200, beard ₹100, de-tan, hair spa, colour and groom makeup at Lakme unisex salon, Naya Chowk. Prices & tips.",
   h1: "Men's salon in Ballia: haircut, beard, hair spa and groom makeup",
   img: "groom-makeup-ballia",
   answer: `At ${biz.name}, a unisex salon at Naya Chowk, Ballia, a men's haircut costs ${inr(200)}, a beard trim ${inr(100)}, de-tan ${inr(600)}, hair spa ${inr(700)}, global colour ${inr(1000)} and a facial ${inr(1200)}. Grooming packages start at ${inr(499)}. Grooms should start skin prep 3–4 weeks before the wedding.`,
@@ -296,8 +296,8 @@ const pages = posts.map((p) => {
 const BC = crumbs([["/blog/", "Blog"]]);
 const index = {
   route: "/blog/",
-  title: "Beauty Blog: Bridal, Hair & Skin Tips | Lakmee Salon Ballia",
-  description: "Guides from Lakmee Salon Ballia on bridal makeup prices, keratin vs smoothening, facials like O3+ and HydraFacial, and men's grooming in Ballia.",
+  title: "Beauty Blog: Bridal, Hair & Skin Tips | Lakme Salon Ballia",
+  description: "Guides from Lakme Salon Ballia on bridal makeup prices, keratin vs smoothening, facials like O3+ and HydraFacial, and men's grooming in Ballia.",
   og: "blog",
   ld: [BC.ld, { "@context": "https://schema.org", "@type": "Blog", name: `${biz.name} beauty blog`, url: SITE_URL + "/blog/", blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.h1, url: `${SITE_URL}/blog/${p.slug}/`, datePublished: DATE })) }],
   body: `

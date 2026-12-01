@@ -26,8 +26,8 @@ const brands = {
 
 const about = {
   route: "/about/",
-  title: "About Lakmee Salon Ballia | Rashmi Kumari, Since 2019",
-  description: "Meet Lakmee Salon Ballia: a unisex salon at Naya Chowk run by Rashmi Kumari since 2019. EHS hair training, makeup diploma, premium products.",
+  title: "About Lakme Salon Ballia | Rashmi Kumari, Since 2019",
+  description: "Meet Lakme Salon Ballia: a unisex salon at Naya Chowk run by Rashmi Kumari since 2019. EHS hair training, makeup diploma, premium products.",
   og: "about",
   ld: [A.ld, { "@context": "https://schema.org", "@type": "AboutPage", about: { "@id": "https://lakmeesalonballia.com/#salon" } }, { "@context": "https://schema.org", "@type": "Person", name: biz.owner, jobTitle: "Founder & lead makeup artist", image: "https://lakmeesalonballia.com/img/rashmi-kumari-owner-lakmee-salon-ballia.jpg", hasCredential: { "@type": "EducationalOccupationalCredential", name: "Professional makeup artistry certificate", recognizedBy: { "@type": "Organization", name: "Triloki Prasad Academy" } }, worksFor: { "@id": "https://lakmeesalonballia.com/#salon" } }],
   body: `
@@ -87,7 +87,7 @@ const PF = faq([
 const products = {
   route: "/premium-products/",
   title: "Premium Makeup & Hair Brands | Best Makeup Salon Ballia",
-  description: "Why Lakmee Salon Ballia uses M·A·C, Huda Beauty, Bobbi Brown, Estée Lauder, Temptu airbrush, Moroccanoil & Schwarzkopf for longer-lasting results.",
+  description: "Why Lakme Salon Ballia uses M·A·C, Huda Beauty, Bobbi Brown, Estée Lauder, Temptu airbrush, Moroccanoil & Schwarzkopf for longer-lasting results.",
   og: "products",
   ld: [P.ld, PF.ld],
   body: `
@@ -127,13 +127,13 @@ const products = {
 
 const contact = {
   route: "/contact/",
-  title: "Contact & Book | Lakmee Salon Ballia, Naya Chowk",
-  description: "Book at Lakmee Salon Ballia on WhatsApp or call +91 99361 69093. Opposite Ramlila Maidan, Naya Chowk, Ballia 277001. Open daily 10 am to 8 pm.",
+  title: "Contact & Book | Lakme Salon Ballia, Naya Chowk",
+  description: "Book at Lakme Salon Ballia on WhatsApp or call +91 99361 69093. Opposite Ramlila Maidan, Naya Chowk, Ballia 277001. Open daily 10 am to 8 pm.",
   og: "contact",
   ld: [K.ld, { "@context": "https://schema.org", "@type": "ContactPage", about: { "@id": "https://lakmeesalonballia.com/#salon" } }],
   body: `
 <section class="page-hero"><div class="wrap">${K.html}
- <h1>Contact &amp; book at Lakmee Salon Ballia</h1>
+ <h1>Contact &amp; book at Lakme Salon Ballia</h1>
  <p class="lede">The quickest way to book is WhatsApp. Tell us the service and your preferred date, and we'll confirm a time.</p>
  <div class="btns">${waBtn()}${callBtn()}</div>
 </div></section>
@@ -177,8 +177,8 @@ const contact = {
 
 const notFound = {
   route: "/404",
-  title: "Page not found | Lakmee Salon Ballia",
-  description: "This page doesn't exist. Browse our services, bridal makeup, offers or contact Lakmee Salon Ballia.",
+  title: "Page not found | Lakme Salon Ballia",
+  description: "This page doesn't exist. Browse our services, bridal makeup, offers or contact Lakme Salon Ballia.",
   og: "home",
   body: `<section class="sec"><div class="wrap" style="max-width:760px"><p class="eyebrow">Error 404</p><h1>This page has moved or never existed</h1><p class="lede">Try one of these instead:</p><ul class="chips" style="margin-top:20px"><li><a href="/">Home</a></li><li><a href="/services/">Services &amp; prices</a></li><li><a href="/bridal-makeup/">Bridal makeup</a></li><li><a href="/offers/">Offers</a></li><li><a href="/contact/">Contact</a></li></ul><div class="btns">${waBtn()}</div></div></section>`,
 };

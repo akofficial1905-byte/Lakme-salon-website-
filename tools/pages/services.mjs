@@ -15,10 +15,10 @@ const F = faq([
 
 export default {
   route: "/services/",
-  title: "Salon Services & Price List in Ballia | Lakmee Salon",
-  description: "Price list for haircut, hair colour, keratin, smoothening, hair botox, facials, waxing, nails & men's grooming at Lakmee Salon Ballia, Naya Chowk.",
+  title: "Salon Services & Price List in Ballia | Lakme Salon",
+  description: "Price list for haircut, hair colour, keratin, smoothening, hair botox, facials, waxing, nails & men's grooming at Lakme Salon Ballia, Naya Chowk.",
   og: "services",
-  ld: [C.ld, F.ld, { "@context": "https://schema.org", "@type": "OfferCatalog", name: "Lakmee Salon Ballia price list", itemListElement: [...prices.hairTexture, ...prices.mens, ...prices.engagement].map(([n, p]) => ({ "@type": "Offer", price: p, priceCurrency: "INR", itemOffered: { "@type": "Service", name: n, provider: { "@id": "https://lakmeesalonballia.com/#salon" } } })) }],
+  ld: [C.ld, F.ld, { "@context": "https://schema.org", "@type": "OfferCatalog", name: "Lakme Salon Ballia price list", itemListElement: [...prices.hairTexture, ...prices.mens, ...prices.engagement].map(([n, p]) => ({ "@type": "Offer", price: p, priceCurrency: "INR", itemOffered: { "@type": "Service", name: n, provider: { "@id": "https://lakmeesalonballia.com/#salon" } } })) }],
   body: `
 <section class="page-hero royal-hero"><div class="wrap ph-split">
  <div data-enter>${C.html}
@@ -27,7 +27,7 @@ export default {
   <div class="btns"><a class="btn btn-royal" href="/price-list/">See full price list</a>${waBtn("Ask for a price")}</div>
   <ul class="chips" style="margin-top:28px" aria-label="Jump to"><li><a href="#hair">Hair</a></li><li><a href="#hair-treatments">Keratin &amp; smoothening</a></li><li><a href="#skin">Facials</a></li><li><a href="#makeup">Makeup</a></li><li><a href="#waxing">Waxing &amp; nails</a></li><li><a href="#men">Men</a></li></ul>
  </div>
- <figure class="ph r45">${pic("lakmee-salon-ballia-interior-2", { eager: true, sizes: "(min-width:900px) 480px, 100vw", alt: "Cutting stations inside Lakmee Salon Ballia" })}</figure>
+ <figure class="ph r45">${pic("lakmee-salon-ballia-interior-2", { eager: true, sizes: "(min-width:900px) 480px, 100vw", alt: "Cutting stations inside Lakme Salon Ballia" })}</figure>
 </div></section>
 
 <section class="sec" id="hair" aria-labelledby="h-hair"><div class="wrap tall-small">

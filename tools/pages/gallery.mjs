@@ -15,10 +15,10 @@ const vid = (slug, title) => { const v = media.videos[slug]; return `<figure sty
 
 export default {
   route: "/gallery/",
-  title: "Bridal Makeup & Hair Gallery | Lakmee Salon Ballia",
-  description: "Photos and videos of real brides, engagement looks, hair colour, keratin results and grooms done at Lakmee Salon Ballia, Naya Chowk.",
+  title: "Bridal Makeup & Hair Gallery | Lakme Salon Ballia",
+  description: "Photos and videos of real brides, engagement looks, hair colour, keratin results and grooms done at Lakme Salon Ballia, Naya Chowk.",
   og: "gallery",
-  ld: [C.ld, { "@context": "https://schema.org", "@type": "ImageGallery", name: "Lakmee Salon Ballia gallery", image: groups.flatMap((g) => g[2]).map((s) => ({ "@type": "ImageObject", contentUrl: `https://lakmeesalonballia.com/img/${s}.jpg`, description: media.images[s].alt })) }, ...["bridal-entry-ballia", "hair-colour-reveal-ballia"].map((s, i) => ({ "@context": "https://schema.org", "@type": "VideoObject", name: i ? "Hair colour with highlights, Lakmee Salon Ballia" : "Bride ready after bridal makeup, Lakmee Salon Ballia", description: i ? "Highlights and gloss finish on long hair at Lakmee Salon Ballia." : "A bride dances after her bridal makeup and draping at Lakmee Salon Ballia.", thumbnailUrl: `https://lakmeesalonballia.com/img/${s}-poster.jpg`, contentUrl: `https://lakmeesalonballia.com/video/${s}.mp4`, uploadDate: "2026-11-30" }))],
+  ld: [C.ld, { "@context": "https://schema.org", "@type": "ImageGallery", name: "Lakme Salon Ballia gallery", image: groups.flatMap((g) => g[2]).map((s) => ({ "@type": "ImageObject", contentUrl: `https://lakmeesalonballia.com/img/${s}.jpg`, description: media.images[s].alt })) }, ...["bridal-entry-ballia", "hair-colour-reveal-ballia"].map((s, i) => ({ "@context": "https://schema.org", "@type": "VideoObject", name: i ? "Hair colour with highlights, Lakme Salon Ballia" : "Bride ready after bridal makeup, Lakme Salon Ballia", description: i ? "Highlights and gloss finish on long hair at Lakme Salon Ballia." : "A bride dances after her bridal makeup and draping at Lakme Salon Ballia.", thumbnailUrl: `https://lakmeesalonballia.com/img/${s}-poster.jpg`, contentUrl: `https://lakmeesalonballia.com/video/${s}.mp4`, uploadDate: "2026-11-30" }))],
   body: `
 <section class="page-hero royal-hero"><div class="wrap">${C.html}
  <h1>Bridal makeup &amp; hair <em class="gold">gallery</em> from Ballia</h1>

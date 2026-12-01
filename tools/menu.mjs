@@ -1,4 +1,4 @@
-// Salon menu transcribed from Lakmee Salon Ballia's printed menu (women: 23 pages, men: 7 pages), Nov 2026.
+// Salon menu transcribed from Lakme Salon Ballia's printed menu (women: 23 pages, men: 7 pages), Nov 2026.
 // Item forms:
 //   ["Name", price]                         single price
 //   ["Name", { S: 400, M: 550, W: 600 }]    by hair length (S = up to shoulder, M = up to mid-back, W = waist & below, F = fringe, C = crown)

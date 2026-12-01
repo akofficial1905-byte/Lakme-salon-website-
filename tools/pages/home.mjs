@@ -6,7 +6,7 @@ const preload = `<link rel="preload" as="image" type="image/avif" imagesrcset="$
 
 const F = faq([
   ["Which is the best salon in Ballia for bridal makeup?", `${biz.name} at Naya Chowk is rated ${biz.rating.value}/5 on Google by ${biz.rating.count} clients and has done bridal makeup in Ballia since ${biz.founded}. Bridal packages run from ${inr(9999)} (Classic Cream) to ${inr(24999)} (Signature), with HD, MAC HD and airbrush options; every package includes hairstyling, draping, nail paint and lashes.`],
-  ["Is Lakmee Salon Ballia a unisex salon?", "Yes. We have separate sections for women and men, with haircuts, beard styling, hair colour, de-tan, facials and groom makeup for men."],
+  ["Is Lakme Salon Ballia a unisex salon?", "Yes. We have separate sections for women and men, with haircuts, beard styling, hair colour, de-tan, facials and groom makeup for men."],
   ["What are your timings?", `We are open ${biz.hours}, including Sundays. Walk-ins are welcome; for bridal makeup, keratin or smoothening please book ahead on WhatsApp.`],
   ["How much does engagement makeup cost in Ballia?", `Our engagement makeup starts at ${inr(6999)} for Classic Cream makeup and goes up to ${inr(18999)} for Signature makeup. Airbrush packages come with free party makeup.`],
   ["Do you do keratin, smoothening and hair botox?", `Yes. Rebonding or smoothening starts at ${inr(3999)}, hair botox and premium keratin at ${inr(4999)}, Botoliss at ${inr(5999)}. The final price depends on hair length.`],
@@ -26,7 +26,7 @@ const services = [
 
 export default {
   route: "/",
-  title: "Lakmee Salon Ballia | Bridal Makeup, Hair & Unisex Salon",
+  title: "Lakme Salon Ballia | Bridal Makeup, Hair & Unisex Salon",
   description: "Unisex salon at Naya Chowk, Ballia. Bridal & engagement makeup, keratin, hair colour, facials & men's grooming. Rated 4.8★ on Google. Open daily 10–8.",
   og: "home",
   preload,
@@ -72,7 +72,7 @@ export default {
 <section class="sec dark" aria-labelledby="offers-now" style="padding:64px 0">
  <div class="wrap">
   <div class="sec-head"><h2 id="offers-now">Offers running now</h2><a class="btn btn-royal" href="${wa("Hi, I'd like to book makeup for my function on: ")}" target="_blank" rel="noopener">Book your makeup now</a></div>
-  <div class="offer-cards">${offersNow.map((o) => `<div class="offer-card"><span class="tag">${o.tag}</span><b><a href="${o.href}">${o.title}</a></b><small>${o.text}</small><a class="btn btn-royal" style="margin-top:auto;min-height:44px;padding:10px 14px" href="${wa(`Hi Lakmee Salon Ballia, I'd like to book this offer: ${o.title}. Please share an available slot.`)}" target="_blank" rel="noopener">Book now</a></div>`).join("")}</div>
+  <div class="offer-cards">${offersNow.map((o) => `<div class="offer-card"><span class="tag">${o.tag}</span><b><a href="${o.href}">${o.title}</a></b><small>${o.text}</small><a class="btn btn-royal" style="margin-top:auto;min-height:44px;padding:10px 14px" href="${wa(`Hi Lakme Salon Ballia, I'd like to book this offer: ${o.title}. Please share an available slot.`)}" target="_blank" rel="noopener">Book now</a></div>`).join("")}</div>
  </div>
 </section>
 

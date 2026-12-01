@@ -3,7 +3,7 @@ import { biz, prices, inr, wa, reviews } from "../site.mjs";
 
 const C = crumbs([["/bridal-makeup/", "Bridal makeup"]]);
 const F = faq([
-  ["What is the price of bridal makeup in Ballia?", `Bridal makeup at Lakmee Salon Ballia costs ${inr(9999)} (Classic Cream), ${inr(11999)} (MAC HD), ${inr(15999)} (Glam), ${inr(17999)} (Ultimate Airbrush), ${inr(19999)} (HD Airbrush), ${inr(21999)} (Glam Airbrush) and ${inr(24999)} (Signature). Engagement packages run from ${inr(6999)} to ${inr(18999)}.`],
+  ["What is the price of bridal makeup in Ballia?", `Bridal makeup at Lakme Salon Ballia costs ${inr(9999)} (Classic Cream), ${inr(11999)} (MAC HD), ${inr(15999)} (Glam), ${inr(17999)} (Ultimate Airbrush), ${inr(19999)} (HD Airbrush), ${inr(21999)} (Glam Airbrush) and ${inr(24999)} (Signature). Engagement packages run from ${inr(6999)} to ${inr(18999)}.`],
   ["HD makeup or airbrush makeup: which is better for a bride?", "Airbrush gives the lightest, most even finish and lasts longest in heat and humidity, which makes it a popular choice for summer weddings. HD makeup (with brushes and sponges) gives fuller coverage and a little more glow. Both photograph well; we decide after a skin check."],
   ["How early should I book my bridal makeup?", "Book 1 to 3 months before the wedding, earlier for peak lagan dates (November–February and April–June). A trial and pre-bridal facials are best 2 to 4 weeks before."],
   ["What is included in your makeup packages?", "Every package includes hairstyling, saree or dupatta draping, nail paint and eyelashes. Airbrush packages also include free party makeup for another function."],
@@ -13,7 +13,7 @@ const F = faq([
 
 export default {
   route: "/bridal-makeup/",
-  title: "Bridal Makeup in Ballia | HD & Airbrush | Lakmee Salon",
+  title: "Bridal Makeup in Ballia | HD & Airbrush | Lakme Salon",
   description: "Bridal, engagement & party makeup in Ballia. HD, MAC HD and airbrush packages from ₹6,999 with hairstyling & draping. Free party makeup with airbrush.",
   og: "bridal",
   ld: [C.ld, F.ld, { "@context": "https://schema.org", "@type": "Service", name: "Bridal makeup in Ballia", serviceType: "Bridal makeup", provider: { "@id": "https://lakmeesalonballia.com/#salon" }, areaServed: "Ballia, Uttar Pradesh", offers: prices.engagement.map(([n, p]) => ({ "@type": "Offer", name: n, price: p, priceCurrency: "INR" })) }],

@@ -2,9 +2,9 @@
 export const SITE_URL = "https://lakmeesalonballia.com"; // TODO: replace with your real domain before deploying
 
 export const biz = {
-  name: "Lakmee Salon Ballia",
-  short: "Lakmee Salon",
-  alternateName: ["Lakme Salon Ballia", "Lakmee Salon", "Lakmée Salon Ballia"],
+  name: "Lakme Salon Ballia",
+  short: "Lakme Salon",
+  alternateName: ["Lakmé Salon Ballia", "Lakme Salon", "Lakmee Salon Ballia"],
   tagline: "Unisex salon for bridal makeup, hair and skin in Ballia",
   phoneDisplay: "+91 99361 69093",
   phoneE164: "+919936169093",
@@ -30,7 +30,7 @@ export const biz = {
   areas: ["Ballia city", "Naya Chowk", "Bahadurpur", "Civil Line", "Japlinganj", "Rasra", "Bansdih", "Belthara Road", "Sikanderpur", "Bairia", "Nagra", "Phephna", "Haldi", "Chitbadagaon", "Maniar"],
 };
 
-export const wa = (text = "Hi Lakmee Salon Ballia, I'd like to book an appointment.") =>
+export const wa = (text = "Hi Lakme Salon Ballia, I'd like to book an appointment.") =>
   `https://wa.me/${biz.whatsapp}?text=${encodeURIComponent(text)}`;
 export const tel = `tel:${biz.phoneE164}`;
 

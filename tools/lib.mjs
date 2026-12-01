@@ -118,7 +118,7 @@ export function salonLD() {
 import { LEN } from "./menu.mjs";
 const rupee = (n) => "₹" + n.toLocaleString("en-IN");
 export function menuHTML(groups, who) {
-  const book = (n) => `https://wa.me/${biz.whatsapp}?text=${encodeURIComponent(`Hi Lakmee Salon Ballia, I'd like to book (${who}): ${n}. Please share an available slot.`)}`;
+  const book = (n) => `https://wa.me/${biz.whatsapp}?text=${encodeURIComponent(`Hi Lakme Salon Ballia, I'd like to book (${who}): ${n}. Please share an available slot.`)}`;
   const priceCell = (p, o) => {
     if (p == null && !o?.offer) return `<span class="mp-ask">Ask</span>`;
     if (p == null) return `<span class="mp-offer">${rupee(o.offer)}</span>`;
