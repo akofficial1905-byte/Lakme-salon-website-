@@ -1,5 +1,5 @@
 // Single source of truth for business facts. Edit here; every page, schema and footer reads it.
-export const SITE_URL = "https://lakmeesalonballia.com"; // TODO: replace with your real domain before deploying
+export const SITE_URL = "https://bestsalonballia.in";
 
 export const biz = {
   name: "Lakme Salon Ballia",

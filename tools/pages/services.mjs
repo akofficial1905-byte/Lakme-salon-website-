@@ -18,7 +18,7 @@ export default {
   title: "Salon Services & Price List in Ballia | Lakme Salon",
   description: "Price list for haircut, hair colour, keratin, smoothening, hair botox, facials, waxing, nails & men's grooming at Lakme Salon Ballia, Naya Chowk.",
   og: "services",
-  ld: [C.ld, F.ld, { "@context": "https://schema.org", "@type": "OfferCatalog", name: "Lakme Salon Ballia price list", itemListElement: [...prices.hairTexture, ...prices.mens, ...prices.engagement].map(([n, p]) => ({ "@type": "Offer", price: p, priceCurrency: "INR", itemOffered: { "@type": "Service", name: n, provider: { "@id": "https://lakmeesalonballia.com/#salon" } } })) }],
+  ld: [C.ld, F.ld, { "@context": "https://schema.org", "@type": "OfferCatalog", name: "Lakme Salon Ballia price list", itemListElement: [...prices.hairTexture, ...prices.mens, ...prices.engagement].map(([n, p]) => ({ "@type": "Offer", price: p, priceCurrency: "INR", itemOffered: { "@type": "Service", name: n, provider: { "@id": "https://bestsalonballia.in/#salon" } } })) }],
   body: `
 <section class="page-hero royal-hero"><div class="wrap ph-split">
  <div data-enter>${C.html}

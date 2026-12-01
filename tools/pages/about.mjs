@@ -29,7 +29,7 @@ const about = {
   title: "About Lakme Salon Ballia | Rashmi Kumari, Since 2019",
   description: "Meet Lakme Salon Ballia: a unisex salon at Naya Chowk run by Rashmi Kumari since 2019. EHS hair training, makeup diploma, premium products.",
   og: "about",
-  ld: [A.ld, { "@context": "https://schema.org", "@type": "AboutPage", about: { "@id": "https://lakmeesalonballia.com/#salon" } }, { "@context": "https://schema.org", "@type": "Person", name: biz.owner, jobTitle: "Founder & lead makeup artist", image: "https://lakmeesalonballia.com/img/rashmi-kumari-owner-lakmee-salon-ballia.jpg", hasCredential: { "@type": "EducationalOccupationalCredential", name: "Professional makeup artistry certificate", recognizedBy: { "@type": "Organization", name: "Triloki Prasad Academy" } }, worksFor: { "@id": "https://lakmeesalonballia.com/#salon" } }],
+  ld: [A.ld, { "@context": "https://schema.org", "@type": "AboutPage", about: { "@id": "https://bestsalonballia.in/#salon" } }, { "@context": "https://schema.org", "@type": "Person", name: biz.owner, jobTitle: "Founder & lead makeup artist", image: "https://bestsalonballia.in/img/rashmi-kumari-owner-lakmee-salon-ballia.jpg", hasCredential: { "@type": "EducationalOccupationalCredential", name: "Professional makeup artistry certificate", recognizedBy: { "@type": "Organization", name: "Triloki Prasad Academy" } }, worksFor: { "@id": "https://bestsalonballia.in/#salon" } }],
   body: `
 <section class="page-hero royal-hero"><div class="wrap ph-split">
  <div data-enter>${A.html}
@@ -130,7 +130,7 @@ const contact = {
   title: "Contact & Book | Lakme Salon Ballia, Naya Chowk",
   description: "Book at Lakme Salon Ballia on WhatsApp or call +91 99361 69093. Opposite Ramlila Maidan, Naya Chowk, Ballia 277001. Open daily 10 am to 8 pm.",
   og: "contact",
-  ld: [K.ld, { "@context": "https://schema.org", "@type": "ContactPage", about: { "@id": "https://lakmeesalonballia.com/#salon" } }],
+  ld: [K.ld, { "@context": "https://schema.org", "@type": "ContactPage", about: { "@id": "https://bestsalonballia.in/#salon" } }],
   body: `
 <section class="page-hero"><div class="wrap">${K.html}
  <h1>Contact &amp; book at Lakme Salon Ballia</h1>
