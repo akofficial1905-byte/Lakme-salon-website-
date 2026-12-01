@@ -28,7 +28,7 @@ for (const [name, img, lines, sub] of cards) {
   const svg = `<svg width="680" height="630" xmlns="http://www.w3.org/2000/svg"><rect width="680" height="630" fill="#14110e"/><rect x="56" y="196" width="64" height="3" fill="#c9a66b"/>
   ${lines.map((l, i) => `<text x="56" y="${290 + i * 62}" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" fill="#f7f2ea">${esc(l)}</text>`).join("")}
   <text x="56" y="${290 + lines.length * 62 + 14}" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#c9a66b">${esc(sub)}</text>
-  <text x="56" y="580" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#cfc4b4">lakmeesalonballia · Call/WhatsApp 99361 69093</text></svg>`;
+  <text x="56" y="580" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#cfc4b4">bestsalonballia.in · Call/WhatsApp 99361 69093</text></svg>`;
   await sharp({ create: { width: 1200, height: 630, channels: 3, background: "#14110e" } })
     .composite([{ input: photo, left: 0, top: 0 }, { input: Buffer.from(svg), left: 520, top: 0 }, { input: logo, left: 576, top: 70 }])
     .jpeg({ quality: 82, mozjpeg: true }).toFile(path.join(out, name + ".jpg"));

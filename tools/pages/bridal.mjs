@@ -16,7 +16,7 @@ export default {
   title: "Bridal Makeup in Ballia | HD & Airbrush | Lakme Salon",
   description: "Bridal, engagement & party makeup in Ballia. HD, MAC HD and airbrush packages from ₹6,999 with hairstyling & draping. Free party makeup with airbrush.",
   og: "bridal",
-  ld: [C.ld, F.ld, { "@context": "https://schema.org", "@type": "Service", name: "Bridal makeup in Ballia", serviceType: "Bridal makeup", provider: { "@id": "https://lakmeesalonballia.com/#salon" }, areaServed: "Ballia, Uttar Pradesh", offers: prices.engagement.map(([n, p]) => ({ "@type": "Offer", name: n, price: p, priceCurrency: "INR" })) }],
+  ld: [C.ld, F.ld, { "@context": "https://schema.org", "@type": "Service", name: "Bridal makeup in Ballia", serviceType: "Bridal makeup", provider: { "@id": "https://bestsalonballia.in/#salon" }, areaServed: "Ballia, Uttar Pradesh", offers: prices.engagement.map(([n, p]) => ({ "@type": "Offer", name: n, price: p, priceCurrency: "INR" })) }],
   body: `
 <section class="hero"><div class="wrap hero-in">
  <div data-enter>${C.html.replace('class="crumbs"', 'class="crumbs" style="color:var(--on-dark-muted)"')}
