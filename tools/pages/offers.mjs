@@ -16,9 +16,11 @@ const deal = ({ tag, name, items, now, was, from, badge, hot }) => `
  <a class="btn btn-royal deal-btn" href="${book(`${name} at ${inr(now)}`)}" target="_blank" rel="noopener">Book now</a>
 </article>`;
 
-const section = (id, eyebrow, title, intro, cards, alt) => `
+const strip = (imgs) => imgs.length ? `<div class="offer-strip">${imgs.map((i) => `<figure class="ph">${pic(i, { sizes: "(min-width:900px) 290px, 25vw" })}</figure>`).join("")}</div>` : "";
+const section = (id, eyebrow, title, intro, cards, alt, imgs = []) => `
 <section class="sec${alt ? " alt" : ""}" id="${id}" aria-labelledby="h-${id}"><div class="wrap">
  <div class="sec-head"><div><p class="eyebrow">${eyebrow}</p><h2 id="h-${id}">${title}</h2></div>${intro ? `<p>${intro}</p>` : ""}</div>
+ ${strip(imgs)}
  <div class="deals">${cards.join("")}</div>
 </div></section>`;
 
@@ -63,11 +65,11 @@ export default {
  <a class="ph" href="/img/offer-haircut-499.jpg" style="max-width:440px;justify-self:center">${pic("offer-haircut-499", { sizes: "(min-width:768px) 440px, 100vw" })}</a>
 </div></section>
 
-${section("men", "Men", `Men's grooming packages: save up to ${Math.max(...prices.mensPackages.map((p)=>Math.round(((p.regular-p.offer)/p.regular)*100)))}%`, "Our men's section packages bundle the services you book anyway, for less.", menCards, true)}
-${section("waxing", "Waxing", "Waxing combos from just " + inr(1050), "Full arms, full legs and peel-off underarms in one sitting.", waxCards)}
-${section("bridal", "Bridal", "Bridal makeup from " + inr(9999) + ", party makeup FREE with airbrush", "Every package includes makeup, hairstyling, draping, nail paint and eyelashes.", bridalCards, true)}
-${section("engagement", "Engagement", "Engagement makeup from just " + inr(6999), "Book any airbrush package and get party makeup free for another function.", engCards)}
-${section("hair", "Hair treatments", "Smoothening from " + inr(3999) + ", keratin &amp; botox from " + inr(4999), "Frizz-free, glossy hair with Beauty Garage and Moroccanoil care.", texCards, true)}
+${section("men", "Men", `Men's grooming packages: save up to ${Math.max(...prices.mensPackages.map((p)=>Math.round(((p.regular-p.offer)/p.regular)*100)))}%`, "Our men's section packages bundle the services you book anyway, for less.", menCards, true, ["mens-skin-fade-haircut-ballia", "mens-beard-styling-ballia", "mens-undercut-styling", "groom-look-ballia-sherwani"])}
+${section("waxing", "Waxing", "Waxing combos from just " + inr(1050), "Full arms, full legs and peel-off underarms in one sitting.", waxCards, false, ["bridal-nail-art-pink-glitter", "lakmee-salon-ballia-interior", "nail-extensions-glitter", "bridal-nail-art-mehndi"])}
+${section("bridal", "Bridal", "Bridal makeup from " + inr(9999) + ", party makeup FREE with airbrush", "Every package includes makeup, hairstyling, draping, nail paint and eyelashes.", bridalCards, true, ["bridal-makeup-ballia-nath-closeup", "bridal-makeup-ballia-kundan", "bride-makeup-ballia-03", "bridal-makeup-ballia-red-bride"])}
+${section("engagement", "Engagement", "Engagement makeup from just " + inr(6999), "Book any airbrush package and get party makeup free for another function.", engCards, false, ["engagement-makeup-ballia-soft-glam", "engagement-makeup-ballia-gold-gown", "party-makeup-ballia-pink-lehenga", "engagement-makeup-ballia-roses"])}
+${section("hair", "Hair treatments", "Smoothening from " + inr(3999) + ", keratin &amp; botox from " + inr(4999), "Frizz-free, glossy hair with Beauty Garage and Moroccanoil care.", texCards, true, ["hair-smoothening-sleek-ballia", "hair-keratin-ash-straight", "hair-colour-caramel-balayage-curls", "hair-straightening-result-ballia"])}
 
 <section class="sec band"><div class="wrap" style="text-align:center;max-width:820px"><h2>Limited-time offers. Book your slot today</h2><p class="lede" style="margin:0 auto">Bridal and festive dates fill fastest. Send your date on WhatsApp and we'll hold it.</p><div class="btns" style="justify-content:center"><a class="btn btn-royal" href="${book("an offer from your website")}" target="_blank" rel="noopener">Book now on WhatsApp</a>${callBtn("Call the salon")}</div></div></section>`,
 };

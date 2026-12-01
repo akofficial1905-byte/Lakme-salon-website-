@@ -453,3 +453,15 @@ th{font-weight:700;background:var(--surface)}
 .theme-men .gswitch a[aria-current]{background:#9fb0be;color:#0b0e11}
 @media (min-width:1220px){.gswitch{margin-left:20px;margin-right:0}.gswitch a{padding:0 16px}}
 @media (max-width:380px){.gswitch a{padding:0 9px;font-size:.72rem}.brand img{height:26px}}
+/* home: owner beside "trained hands" */
+.why-grid{display:grid;gap:36px;align-items:center}
+@media (min-width:900px){.why-grid{grid-template-columns:5fr 7fr;gap:64px}}
+.why-photo{display:block;text-decoration:none;color:var(--on-dark);max-width:440px}
+.why-photo .ph{outline:1px solid var(--gold);outline-offset:8px}
+.why-cap{display:block;margin-top:20px;font:600 1.5rem/1.2 var(--serif)}
+.why-cap small{display:block;font:600 .78rem/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+.why-points{gap:22px 32px}
+/* offers: photo row per section */
+.offer-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 26px}
+.offer-strip .ph{aspect-ratio:1}
+@media (max-width:599px){.offer-strip{grid-template-columns:repeat(2,1fr)}}

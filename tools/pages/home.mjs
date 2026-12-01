@@ -114,13 +114,17 @@ export default {
 </section>
 
 <section class="sec dark" aria-labelledby="why">
- <div class="wrap">
-  <div class="sec-head"><h2 id="why">Trained hands, premium kits, honest advice</h2><p>Owner ${biz.owner} built the salon in ${biz.founded} around one rule: use the products and techniques you would want on your own wedding day.</p></div>
-  <div class="grid g4">
-   <div><h3>EHS-trained hair team</h3><p class="muted">Cutting, colour and chemical services by stylists trained at Esskay Hairdressing School.</p></div>
-   <div><h3>Makeup diploma</h3><p class="muted">Makeup diploma from Triloki Prasad Academy, with Lakmé-trained service experts.</p></div>
-   <div><h3>Premium products only</h3><p class="muted">M·A·C, Huda Beauty, Bobbi Brown, Estée Lauder, Temptu airbrush, Moroccanoil, Schwarzkopf. <a class="link" style="color:var(--gold)" href="/premium-products/">Why it matters</a></p></div>
-   <div><h3>Free consultation</h3><p class="muted">Skin and hair checked first, so you only pay for what will work.</p></div>
+ <div class="wrap why-grid">
+  <a class="why-photo" href="/about/" aria-label="Meet owner ${biz.owner}">${frame("rashmi-kumari-owner-lakmee-salon-ballia", "r45 arch", { sizes: "(min-width:900px) 420px, 100vw" })}<span class="why-cap">${biz.owner}<small>Founder &amp; lead makeup artist</small></span></a>
+  <div>
+   <div class="sec-head" style="display:block;margin-bottom:28px"><h2 id="why">Trained hands, premium kits, honest advice</h2><p style="margin-top:14px">Owner ${biz.owner} built the salon in ${biz.founded} around one rule: use the products and techniques you would want on your own wedding day.</p></div>
+   <div class="grid g2 why-points">
+    <div><h3>EHS-trained hair team</h3><p class="muted">Cutting, colour and chemical services by stylists trained at Esskay Hairdressing School.</p></div>
+    <div><h3>Makeup diploma</h3><p class="muted">Makeup diploma from Triloki Prasad Academy, with Lakmé-trained service experts.</p></div>
+    <div><h3>Premium products only</h3><p class="muted">M·A·C, Huda Beauty, Bobbi Brown, Estée Lauder, Temptu airbrush, Moroccanoil, Schwarzkopf. <a class="link" style="color:var(--gold)" href="/premium-products/">Why it matters</a></p></div>
+    <div><h3>Free consultation</h3><p class="muted">Skin and hair checked first, so you only pay for what will work.</p></div>
+   </div>
+   <p style="margin-top:8px"><a class="link" style="color:var(--gold)" href="/about/">Meet Rashmi &amp; the team</a></p>
   </div>
  </div>
 </section>
