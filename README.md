@@ -38,7 +38,7 @@ Choose **Add new site → Import an existing project → GitHub**, then pick the
 
 1. Go to app.netlify.com, choose **Add new site → Deploy manually**, and drag the `dist` folder onto the page. Your site is live at `something.netlify.app`.
 2. Or connect a GitHub repo instead: set the build command to `npm run build` and the publish directory to `dist`.
-3. Open **Domain management → Add a domain** and enter your domain (for example `lakmeesalonballia.com`).
+3. Open **Domain management → Add a domain** and enter your domain (for example `bestsalonballia.in`).
 4. At your domain registrar (GoDaddy, Hostinger and so on), point DNS as Netlify instructs: an `A` record for `@` to Netlify's load-balancer IP and a `CNAME` for `www` to your `*.netlify.app` name. Or switch the domain's nameservers to Netlify's.
 5. HTTPS is issued automatically (Let's Encrypt) once DNS resolves. `dist/_headers` sets long cache times for images and fonts.
 
