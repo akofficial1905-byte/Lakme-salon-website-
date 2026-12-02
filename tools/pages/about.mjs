@@ -140,7 +140,7 @@ const contact = {
 
 <section class="sec" aria-labelledby="det"><div class="wrap pair">
  <div>
-  <h2 id="det">Find us at Naya Chowk</h2>
+  <h2 id="det">Salon near you: find us at Naya Chowk, Ballia</h2>
   <p class="type-moment" style="font-size:clamp(2.2rem,6vw,4rem)"><a href="${biz.maps}" target="_blank" rel="noopener">Opposite Ramlila Maidan</a></p>
   <dl class="dl">
    <dt>Name</dt><dd>${biz.name}</dd>

@@ -13,7 +13,7 @@ const F = faq([
 
 export default {
   route: "/bridal-makeup/",
-  title: "Bridal Makeup in Ballia | HD & Airbrush | Lakme Salon",
+  title: "Best Bridal Makeup Artist in Ballia | Lakme Salon",
   description: "Bridal, engagement & party makeup in Ballia. HD, MAC HD and airbrush packages from ₹6,999 with hairstyling & draping. Free party makeup with airbrush.",
   og: "bridal",
   ld: [C.ld, F.ld, { "@context": "https://schema.org", "@type": "Service", name: "Bridal makeup in Ballia", serviceType: "Bridal makeup", provider: { "@id": "https://bestsalonballia.in/#salon" }, areaServed: "Ballia, Uttar Pradesh", offers: prices.engagement.map(([n, p]) => ({ "@type": "Offer", name: n, price: p, priceCurrency: "INR" })) }],
@@ -21,7 +21,7 @@ export default {
 <section class="hero"><div class="wrap hero-in">
  <div data-enter>${C.html.replace('class="crumbs"', 'class="crumbs" style="color:var(--on-dark-muted)"')}
   <p class="eyebrow">Bridal · Engagement · Party · Groom</p>
-  <h1><em class="gold">Bridal makeup</em> in Ballia, made to last the whole wedding</h1>
+  <h1>Best <em class="gold">bridal makeup artist</em> in Ballia</h1>
   <p class="lede">HD, MAC HD and airbrush bridal makeup by ${biz.name}'s artists, led by owner ${biz.owner}. Skin prep that holds in Ballia's heat, lashes that survive the vidaai, and draping that stays put through every ritual.</p>
   <div class="btns"><a class="btn btn-royal" href="${wa("Hi, I'd like to book bridal makeup for my wedding on: ")}" target="_blank" rel="noopener">Book your bridal makeup now</a>${callBtn()}</div>
  </div>
@@ -33,7 +33,7 @@ export default {
 </div></section>
 
 <section class="sec" aria-labelledby="pk"><div class="wrap">
- <div class="sec-head"><h2 id="pk">Bridal &amp; engagement makeup packages</h2><p>All packages include hairstyling, draping, nail paint and eyelashes. Book any airbrush package and get party makeup free for another function.</p></div>
+ <div class="sec-head"><h2 id="pk">Bridal &amp; engagement makeup price in Ballia</h2><p>All packages include hairstyling, draping, nail paint and eyelashes. Book any airbrush package and get party makeup free for another function.</p></div>
  <div class="pair" style="margin-bottom:40px">
   <div><h3>Bridal (wedding day)</h3><ul class="price-list">${prices.bridal.map(([n, p]) => `<li><span>${n}</span><span>${inr(p)}</span></li>`).join("")}</ul></div>
   <div><h3>Engagement</h3><ul class="price-list">${prices.engagement.map(([n, p]) => `<li><span>${n}</span><span>${inr(p)}</span></li>`).join("")}</ul></div>
@@ -49,7 +49,7 @@ export default {
 </div></section>
 
 <section class="sec alt" aria-labelledby="lk"><div class="wrap">
- <div class="sec-head"><h2 id="lk">Recent brides from our chair</h2><a class="link" href="/gallery/#bridal">See the full bridal gallery</a></div>
+ <div class="sec-head"><h2 id="lk">Bridal makeup photos from our Ballia salon</h2><a class="link" href="/gallery/#bridal">See the full bridal gallery</a></div>
  <div class="trio">
   <a class="ph r45" href="/gallery/#bridal">${pic("bride-makeup-ballia-01", { sizes: "(min-width:900px) 480px, 100vw" })}</a>
   <a class="ph r11" href="/gallery/#bridal">${pic("bridal-makeup-ballia-smile", { sizes: "(min-width:900px) 380px, 50vw" })}</a>
@@ -59,7 +59,7 @@ export default {
 
 <section class="sec" aria-labelledby="st"><div class="wrap pair">
  <div>
-  <h2 id="st">How your bridal booking works</h2>
+  <h2 id="st">How to book bridal makeup in Ballia</h2>
   <ol class="prose" style="padding-left:1.2em">
    <li><strong>Free consultation.</strong> Share your outfit, jewellery and venue on WhatsApp or visit the salon. We check your skin and suggest the base.</li>
    <li><strong>Pre-bridal care.</strong> Facials, de-tan and hair spa timed over the weeks before, so the base sits on calm, hydrated skin.</li>
@@ -72,7 +72,7 @@ export default {
 </div></section>
 
 <section class="sec dark" aria-labelledby="eng"><div class="wrap">
- <div class="sec-head"><h2 id="eng">Engagement, reception &amp; party looks</h2><p>Softer bases, curls and colour that match lighter outfits.</p></div>
+ <div class="sec-head"><h2 id="eng">Engagement &amp; party makeup in Ballia</h2><p>Softer bases, curls and colour that match lighter outfits.</p></div>
  <div class="strip">
   ${["engagement-makeup-ballia-gold-lehenga", "party-makeup-ballia-teal", "engagement-makeup-ballia-blue-lehenga", "party-makeup-ballia-red-gown"].map((s) => `<a class="ph r45" href="/gallery/#party">${pic(s, { sizes: "(min-width:900px) 290px, 50vw" })}</a>`).join("")}
  </div>
@@ -81,7 +81,7 @@ export default {
 <section class="sec" aria-labelledby="gr"><div class="wrap pair">
  ${frame("groom-makeup-ballia", "r45", { sizes: "(min-width:768px) 50vw, 100vw" })}
  <div>
-  <h2 id="gr">Groom makeup &amp; styling</h2>
+  <h2 id="gr">Groom makeup in Ballia</h2>
   <p>Photos are unforgiving for grooms too. A clean-up and de-tan a week before, then on the day a light, matte base that evens skin tone without looking like makeup, beard shaping and a hairstyle that holds under the sehra.</p>
   <blockquote style="margin:24px 0 0;font:500 1.35rem/1.35 var(--serif);font-style:italic">“${reviews[5].text}”</blockquote>
   <p class="muted">${reviews[5].name} · Google review</p>
@@ -89,7 +89,7 @@ export default {
 </div></section>
 
 <section class="sec alt" aria-labelledby="bfaq"><div class="wrap">
- <div class="sec-head"><h2 id="bfaq">Bridal makeup questions</h2></div>
+ <div class="sec-head"><h2 id="bfaq">Bridal makeup in Ballia: questions</h2></div>
  ${F.html}
 </div></section>
 

@@ -14,14 +14,14 @@ const F = faq([
 
 export default {
   route: "/price-list/",
-  title: "Women's Salon Price List Ballia | Lakme Salon Menu",
+  title: "Lakme Salon Ballia Price List | Beauty Parlour Rates",
   description: "Full women's menu with prices: haircut, hair colour, smoothening, keratin, hair spa, facials, waxing, bleach, de-tan & manicure at Lakme Salon Ballia.",
   og: "services",
   ld: [C.ld, F.ld, { "@context": "https://schema.org", "@type": "OfferCatalog", name: `${biz.name}: women's menu`, url: SITE_URL + "/price-list/", itemListElement: womenMenu.map((g) => ({ "@type": "OfferCatalog", name: g.title, itemListElement: g.items.filter((i) => i[1] || i[2]?.offer).map(([n, p, o]) => ({ "@type": "Offer", price: o?.offer ?? (typeof p === "number" ? p : Math.min(...Object.values(p))), priceCurrency: "INR", itemOffered: { "@type": "Service", name: n } })) })) }],
   body: `
 <section class="page-hero"><div class="wrap">${C.html}
  <p class="eyebrow">Women's menu · ${new Date().getFullYear()}</p>
- <h1>Women's salon price list in <em class="gold">Ballia</em></h1>
+ <h1>Lakme Salon <em class="gold">Ballia</em> price list for women</h1>
  <p class="lede">Every service on our menu with its price. Green badges are running offers. Tap <strong>Book</strong> on any line and WhatsApp opens with that service typed in.</p>
  <div class="who-switch" role="group" aria-label="Choose menu"><a href="/price-list/" aria-current="page">Women's menu</a><a href="/mens-salon-ballia/#menu">Men's menu</a></div>
  <div class="rc-search"><label for="rc-q" class="sr-only">Search services</label><input id="rc-q" type="search" placeholder="Search: smoothening, facial, waxing, colour…" autocomplete="off"><p id="rc-none" class="note" hidden>No service matches. <a href="${wa("Hi, do you offer ")}" target="_blank" rel="noopener">Ask us on WhatsApp</a></p></div>
@@ -30,6 +30,6 @@ ${M.nav}
 <section class="sec" style="padding-top:40px" aria-label="Women's price list"><div class="wrap rc-grid">${M.cats}
  <p class="note" style="grid-column:1/-1">Prices in Indian rupees from our printed menu. Lengths: fringe, up to shoulder, up to mid-back, waist &amp; below. Offers on the <a href="/offers/">offers page</a> may lower these prices. Bridal and engagement makeup packages are on the <a href="/bridal-makeup/">bridal page</a>.</p>
 </div></section>
-<section class="sec alt"><div class="wrap"><div class="sec-head"><h2>Price list questions</h2></div>${F.html}</div></section>
+<section class="sec alt"><div class="wrap"><div class="sec-head"><h2>Ballia beauty parlour price list: questions</h2></div>${F.html}</div></section>
 <section class="sec band"><div class="wrap" style="text-align:center;max-width:820px"><h2>See something you like? Book it now</h2><p class="lede" style="margin:0 auto">Weekends and wedding dates fill first. Message us your day and time.</p><div class="btns" style="justify-content:center"><a class="btn btn-royal" href="${wa("Hi, I'd like to book an appointment on: ")}" target="_blank" rel="noopener">Book now on WhatsApp</a>${callBtn("Call the salon")}</div></div></section>`,
 };

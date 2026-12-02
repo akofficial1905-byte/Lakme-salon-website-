@@ -26,8 +26,8 @@ const services = [
 
 export default {
   route: "/",
-  title: "Lakme Salon Ballia | Bridal Makeup, Hair & Unisex Salon",
-  description: "Unisex salon at Naya Chowk, Ballia. Bridal & engagement makeup, keratin, hair colour, facials & men's grooming. Rated 4.8★ on Google. Open daily 10–8.",
+  title: "Best Salon in Ballia | Lakme Salon: Makeup, Hair, Skin",
+  description: "Best salon in Ballia at Naya Chowk: bridal makeup artist, hair, keratin, facials & men's grooming. Unisex beauty parlour, 4.8★ on Google.",
   og: "home",
   preload,
   ld: [F.ld],
@@ -36,7 +36,7 @@ export default {
  <div class="wrap hero-in">
   <div data-enter>
    <p class="eyebrow">Unisex salon · Naya Chowk, Ballia · Since ${biz.founded}</p>
-   <h1 id="h1"><em class="gold">Bridal makeup</em>, hair &amp; skin salon in Ballia</h1>
+   <h1 id="h1"><em class="gold">Best salon in Ballia</em> for bridal makeup, hair &amp; skin</h1>
    <p class="lede">${biz.name} is where Ballia's brides, grooms and regulars come for HD and airbrush makeup, keratin and colour, facials and sharp men's cuts, done with premium products and free consultation.</p>
    <div class="btns"><a class="btn btn-royal" href="${wa("Hi, I'd like to book makeup for my function on: ")}" target="_blank" rel="noopener">Book your makeup now</a>${waBtn("WhatsApp us")}</div>
    <ul class="figures">
@@ -71,14 +71,14 @@ export default {
 
 <section class="sec dark" aria-labelledby="offers-now" style="padding:64px 0">
  <div class="wrap">
-  <div class="sec-head"><h2 id="offers-now">Offers running now</h2><a class="btn btn-royal" href="${wa("Hi, I'd like to book makeup for my function on: ")}" target="_blank" rel="noopener">Book your makeup now</a></div>
+  <div class="sec-head"><h2 id="offers-now">Salon offers in Ballia running now</h2><a class="btn btn-royal" href="${wa("Hi, I'd like to book makeup for my function on: ")}" target="_blank" rel="noopener">Book your makeup now</a></div>
   <div class="offer-cards">${offersNow.map((o) => `<div class="offer-card"><span class="tag">${o.tag}</span><b><a href="${o.href}">${o.title}</a></b><small>${o.text}</small><a class="btn btn-royal" style="margin-top:auto;min-height:44px;padding:10px 14px" href="${wa(`Hi Lakme Salon Ballia, I'd like to book this offer: ${o.title}. Please share an available slot.`)}" target="_blank" rel="noopener">Book now</a></div>`).join("")}</div>
  </div>
 </section>
 
 <section class="sec" aria-labelledby="svc">
  <div class="wrap">
-  <div class="sec-head"><h2 id="svc">Salon services in Ballia, under one roof</h2><p>From a quick beard line-up to a full bridal day, every service starts with a free consultation and ends with a look you can wear out the door.</p></div>
+  <div class="sec-head"><h2 id="svc">Unisex salon services in Ballia: hair, skin, makeup &amp; men</h2><p>From a quick beard line-up to a full bridal day, every service starts with a free consultation and ends with a look you can wear out the door.</p></div>
   <div class="grid g3">
    ${services.map(([img, t, d, href]) => `<a class="card" href="${href}">${frame(img, "r45", { sizes: "(min-width:768px) 33vw, 100vw" })}<h3>${t}</h3><p>${d}</p><span class="link">Prices &amp; details</span></a>`).join("")}
   </div>
@@ -91,7 +91,7 @@ export default {
   <div class="ts-side">
    <div>
     <p class="eyebrow">Bridal &amp; engagement</p>
-    <h2 id="bridal">Bridal makeup in Ballia that stays perfect from haldi to vidaai</h2>
+    <h2 id="bridal">Best makeup artist in Ballia for bridal &amp; engagement looks</h2>
     <p class="lede">Long-wear HD and airbrush bases, lashes that hold through tears, and draping that survives the dance floor. Bridal packages start at <strong>${inr(9999)}</strong>, engagement at <strong>${inr(6999)}</strong>, and every airbrush package adds <strong>free party makeup</strong>.</p>
     <ul class="price-list" style="margin:18px 0 22px">
      ${prices.bridal.filter((_, i) => [0, 1, 3, 6].includes(i)).map(([n, p]) => `<li><span>Bridal ${n}</span><span>${inr(p)}</span></li>`).join("")}
@@ -105,7 +105,7 @@ export default {
 
 <section class="sec" aria-labelledby="ba">
  <div class="wrap">
-  <div class="sec-head"><h2 id="ba">Before and after, from our chair</h2><p>Real clients, same light, same day. Skin prep, colour correction and soft-glam eyes do the work, not filters.</p></div>
+  <div class="sec-head"><h2 id="ba">Makeup before &amp; after at our Ballia salon</h2><p>Real clients, same light, same day. Skin prep, colour correction and soft-glam eyes do the work, not filters.</p></div>
   <div class="ba">
    <a class="ph r34" href="/gallery/#before-after">${pic("makeup-before-after-ballia", { sizes: "(min-width:768px) 50vw, 100vw" })}</a>
    <a class="ph r34" href="/gallery/#before-after">${pic("makeup-before-after-ballia-2", { sizes: "(min-width:768px) 50vw, 100vw" })}</a>
@@ -117,7 +117,7 @@ export default {
  <div class="wrap why-grid">
   <a class="why-photo" href="/about/" aria-label="Meet owner ${biz.owner}">${frame("rashmi-kumari-owner-lakmee-salon-ballia", "r45 arch", { sizes: "(min-width:900px) 420px, 100vw" })}<span class="why-cap">${biz.owner}<small>Founder &amp; lead makeup artist</small></span></a>
   <div>
-   <div class="sec-head" style="display:block;margin-bottom:28px"><h2 id="why">Trained hands, premium kits, honest advice</h2><p style="margin-top:14px">Owner ${biz.owner} built the salon in ${biz.founded} around one rule: use the products and techniques you would want on your own wedding day.</p></div>
+   <div class="sec-head" style="display:block;margin-bottom:28px"><h2 id="why">Why we are rated the best beauty parlour in Ballia</h2><p style="margin-top:14px">Owner ${biz.owner} built the salon in ${biz.founded} around one rule: use the products and techniques you would want on your own wedding day.</p></div>
    <div class="grid g2 why-points">
     <div><h3>EHS-trained hair team</h3><p class="muted">Cutting, colour and chemical services by stylists trained at Esskay Hairdressing School.</p></div>
     <div><h3>Makeup diploma</h3><p class="muted">Makeup diploma from Triloki Prasad Academy, with Lakmé-trained service experts.</p></div>
@@ -132,7 +132,7 @@ export default {
 <section class="sec" aria-labelledby="rev" style="background:var(--ink-2);color:var(--on-dark)">
  <div class="wrap">
   <div class="sec-head">
-   <div class="rating-big"><b>${biz.rating.value}</b><div><span class="stars" aria-hidden="true">★★★★★</span><h2 id="rev" style="font-size:clamp(1.8rem,4vw,2.6rem);margin:6px 0 0">What Ballia says about us</h2></div></div>
+   <div class="rating-big"><b>${biz.rating.value}</b><div><span class="stars" aria-hidden="true">★★★★★</span><h2 id="rev" style="font-size:clamp(1.8rem,4vw,2.6rem);margin:6px 0 0">Lakme Salon Ballia reviews</h2></div></div>
    <p style="color:var(--on-dark-muted)">${biz.rating.count} Google reviews. <a class="link" style="color:var(--gold)" href="${biz.maps}" target="_blank" rel="noopener">Read them on Google</a></p>
   </div>
   <div class="reviews">
@@ -145,7 +145,7 @@ export default {
  <div class="wrap visit">
   <div class="door">${frame("lakmee-salon-ballia-storefront", "r43", { sizes: "(min-width:900px) 600px, 100vw" })}</div>
   <div>
-   <h2 id="vis">Walk in, no appointment needed</h2>
+   <h2 id="vis">Visit the salon at Naya Chowk, Ballia</h2>
    <p class="type-moment"><a href="${biz.maps}" target="_blank" rel="noopener">Naya Chowk, Ballia</a></p>
    <dl class="dl">
     <dt>Address</dt><dd>${biz.street}, ${biz.locality}, ${biz.region} ${biz.postalCode}</dd>
@@ -160,7 +160,7 @@ export default {
 
 <section class="sec alt" aria-labelledby="faq">
  <div class="wrap">
-  <div class="sec-head"><h2 id="faq">Questions people ask before booking</h2><p>Still unsure? <a class="link" href="${wa("Hi, I have a question about your services.")}" target="_blank" rel="noopener">Ask us on WhatsApp</a></p></div>
+  <div class="sec-head"><h2 id="faq">Salon in Ballia: questions people ask</h2><p>Still unsure? <a class="link" href="${wa("Hi, I have a question about your services.")}" target="_blank" rel="noopener">Ask us on WhatsApp</a></p></div>
   ${F.html}
  </div>
 </section>

@@ -19,7 +19,7 @@ const heroImg = media.images["mens-skin-fade-haircut-ballia"];
 
 export default {
   route: "/mens-salon-ballia/",
-  title: "Men's Salon in Ballia | Haircut ₹200, Beard, Fade | Lakme",
+  title: "Best Men's Salon in Ballia | Haircut ₹200 | Lakme Salon",
   description: "Men's salon at Naya Chowk, Ballia: haircut from ₹200, fades, beard trim & styling, hair colour, hair spa, de-tan and groom makeup. Full men's price list.",
   og: "blog-mens-salon-ballia-grooming-guide",
   bodyClass: "theme-men",
@@ -31,7 +31,7 @@ export default {
 <section class="m-hero"><div class="wrap m-hero-in">
  <div data-enter>${C.html}
   <p class="m-eyebrow">Men's section · Naya Chowk, Ballia</p>
-  <h1>Men's salon in Ballia: sharp cuts, clean fades, better beards</h1>
+  <h1>Best men's salon in Ballia: haircut, fade &amp; beard</h1>
   <p class="lede">A separate men's section with its own chair and stylist. Haircut from <strong>${inr(200)}</strong>, beard from <strong>${inr(100)}</strong>, plus colour, hair spa, de-tan and groom makeup, all at fixed menu prices.</p>
   <div class="btns"><a class="btn m-btn" href="${book("a haircut")}" target="_blank" rel="noopener">${icon.wa}Book a haircut</a><a class="btn btn-ghost" href="#menu">See men's prices</a></div>
   <ul class="m-stats"><li><b>${inr(200)}</b><span>Haircut (offer)</span></li><li><b>${inr(100)}</b><span>Beard trim (offer)</span></li><li><b>${inr(499)}</b><span>Grooming package</span></li></ul>
@@ -43,7 +43,7 @@ export default {
 </div></section>
 
 <section class="sec m-sec" aria-labelledby="m-looks"><div class="wrap">
- <div class="sec-head"><h2 id="m-looks">Cuts &amp; beards from our chair</h2><a class="link" href="/gallery/#men">More men's looks</a></div>
+ <div class="sec-head"><h2 id="m-looks">Men's haircut &amp; beard styles in Ballia</h2><a class="link" href="/gallery/#men">More men's looks</a></div>
  <div class="m-grid">
   ${["mens-side-fade-haircut", "mens-undercut-styling", "mens-haircut-styling-ballia", "mens-beard-grooming-ballia", "groom-look-ballia-sherwani", "mens-facial-ballia", "groom-makeup-ballia-ivory-sherwani", "kids-haircut-ballia"].filter((s) => media.images[s]).map((s) => `<a class="ph" href="/gallery/#men">${pic(s, { sizes: "(min-width:900px) 25vw, 50vw" })}</a>`).join("")}
  </div>
@@ -56,7 +56,7 @@ export default {
 
 <div id="menu"></div>
 <section class="page-hero m-menu-hero" style="padding:44px 0 28px"><div class="wrap">
- <h2 style="margin:0 0 8px">Men's price list</h2>
+ <h2 style="margin:0 0 8px">Men's salon price list in Ballia</h2>
  <div class="who-switch" role="group" aria-label="Choose menu"><a href="/price-list/">Women's menu</a><a href="/mens-salon-ballia/#menu" aria-current="page">Men's menu</a></div>
  <div class="rc-search"><label for="rc-q" class="sr-only">Search men's services</label><input id="rc-q" type="search" placeholder="Search: fade, beard, colour, spa…" autocomplete="off"><p id="rc-none" class="note" hidden>No service matches. <a href="${wa("Hi, do you offer ")}" target="_blank" rel="noopener">Ask us on WhatsApp</a></p></div>
 </div></section>
@@ -66,7 +66,7 @@ ${M.nav}
 </div></section>
 
 <section class="sec m-dark" aria-labelledby="m-vid"><div class="wrap">
- <div class="sec-head"><h2 id="m-vid">Watch the transformations</h2><a class="link" style="color:var(--m-accent)" href="${biz.instagram}" target="_blank" rel="noopener">Follow on Instagram</a></div>
+ <div class="sec-head"><h2 id="m-vid">Men's haircut &amp; beard videos</h2><a class="link" style="color:var(--m-accent)" href="${biz.instagram}" target="_blank" rel="noopener">Follow on Instagram</a></div>
  <div class="m-reels">${vid("mens-skin-fade-reel", "Skin fade haircut reel")}${vid("mens-beard-grooming-reel", "Beard grooming reel")}</div>
 </div></section>
 
@@ -77,7 +77,7 @@ ${M.nav}
  ${frame("mens-section-lakmee-salon-ballia", "r11", { sizes: "(min-width:768px) 50vw, 100vw" })}
 </div></section>
 
-<section class="sec alt"><div class="wrap"><div class="sec-head"><h2>Men's salon questions</h2></div>${F.html}</div></section>
+<section class="sec alt"><div class="wrap"><div class="sec-head"><h2>Men's salon in Ballia: questions</h2></div>${F.html}</div></section>
 
 <section class="sec m-band"><div class="wrap" style="text-align:center;max-width:820px"><h2>Walk in, or skip the wait</h2><p class="lede" style="margin:0 auto">Book your slot on WhatsApp and we'll have the chair ready.</p><div class="btns" style="justify-content:center"><a class="btn m-btn" href="${book("a slot")}" target="_blank" rel="noopener">${icon.wa}Book on WhatsApp</a><a class="btn btn-ghost" href="tel:${biz.phoneE164}">${icon.phone}Call ${biz.phoneDisplay}</a></div></div></section>`,
 };

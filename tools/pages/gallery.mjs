@@ -15,13 +15,13 @@ const vid = (slug, title) => { const v = media.videos[slug]; return `<figure sty
 
 export default {
   route: "/gallery/",
-  title: "Bridal Makeup & Hair Gallery | Lakme Salon Ballia",
+  title: "Lakme Salon Ballia Photos | Bridal Makeup & Hair Gallery",
   description: "Photos and videos of real brides, engagement looks, hair colour, keratin results and grooms done at Lakme Salon Ballia, Naya Chowk.",
   og: "gallery",
   ld: [C.ld, { "@context": "https://schema.org", "@type": "ImageGallery", name: "Lakme Salon Ballia gallery", image: groups.flatMap((g) => g[2]).map((s) => ({ "@type": "ImageObject", contentUrl: `https://bestsalonballia.in/img/${s}.jpg`, description: media.images[s].alt })) }, ...["bridal-entry-ballia", "hair-colour-reveal-ballia"].map((s, i) => ({ "@context": "https://schema.org", "@type": "VideoObject", name: i ? "Hair colour with highlights, Lakme Salon Ballia" : "Bride ready after bridal makeup, Lakme Salon Ballia", description: i ? "Highlights and gloss finish on long hair at Lakme Salon Ballia." : "A bride dances after her bridal makeup and draping at Lakme Salon Ballia.", thumbnailUrl: `https://bestsalonballia.in/img/${s}-poster.jpg`, contentUrl: `https://bestsalonballia.in/video/${s}.mp4`, uploadDate: "2026-11-30" }))],
   body: `
 <section class="page-hero royal-hero"><div class="wrap">${C.html}
- <h1>Bridal makeup &amp; hair <em class="gold">gallery</em> from Ballia</h1>
+ <h1>Lakme Salon Ballia <em class="gold">photos</em>: bridal makeup &amp; hair</h1>
  <p class="lede">Every photo here is a real client of ${biz.name}, shot in the salon or at the venue. More every week on <a class="link" href="${biz.instagram}" target="_blank" rel="noopener">Instagram</a></p>
  <ul class="chips" aria-label="Jump to">${groups.map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join("")}<li><a href="#videos">Videos</a></li></ul>
 </div></section>
