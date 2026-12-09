@@ -33,6 +33,7 @@ for (const p of pages) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="msvalidate.01" content="334212E4D70C116E37F7FDF7CB272591">
 <title>${esc(p.title)}</title>
 <meta name="description" content="${esc(p.description)}">
 ${p.route === "/404" ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}">`}
