@@ -22,11 +22,14 @@ export const biz = {
   hoursShort: "Open daily 10 am – 8 pm",
   founded: "2019",
   owner: "Rashmi Kumari",
-  rating: { value: "4.8", count: 88, source: "Google" },
+  rating: { value: "4.8", count: 114, source: "Google" },
   maps: "https://maps.google.com/?cid=247982968376027844",
   gbpShare: "https://share.google/Yxs1YYs9I5I3xw5js",
   instagram: "https://www.instagram.com/lakmeesalonballia/",
   youtube: "https://www.youtube.com/@Lakmeballia",
+  justdial: "",
+  facebook: "",
+  indexNowKey: "b7e4c2a9f1d84e6a9c3b5d7e0f2a4c61",
   areas: ["Ballia city", "Naya Chowk", "Bahadurpur", "Civil Line", "Japlinganj", "Rasra", "Bansdih", "Belthara Road", "Sikanderpur", "Bairia", "Nagra", "Phephna", "Haldi", "Chitbadagaon", "Maniar"],
 };
 

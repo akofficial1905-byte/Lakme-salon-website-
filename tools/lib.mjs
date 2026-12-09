@@ -108,7 +108,7 @@ export function salonLD() {
     hasMap: biz.maps,
     openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "10:00", closes: "20:00" }],
     areaServed: biz.areas.map((a) => ({ "@type": "Place", name: a + (a.includes("Ballia") ? "" : ", Ballia") })),
-    sameAs: [biz.instagram, biz.youtube, biz.maps],
+    sameAs: [biz.instagram, biz.youtube, biz.maps, biz.justdial, biz.facebook].filter(Boolean),
     knowsAbout: ["Bridal makeup", "HD makeup", "Airbrush makeup", "Engagement makeup", "Keratin treatment", "Hair smoothening", "Hair botox", "Nanoplastia", "Hair colour", "Balayage", "HydraFacial", "O3+ facial", "Waxing", "Nail extensions", "Men's grooming"],
     hasOfferCatalog: { "@type": "OfferCatalog", name: "Salon services", itemListElement: ["Bridal makeup", "Engagement makeup", "Party makeup", "Haircut", "Hair colour", "Keratin & smoothening", "Hair spa", "Facials", "Waxing", "Nail art & extensions", "Men's grooming", "Groom makeup"].map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s } })) },
   };
