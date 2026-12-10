@@ -128,7 +128,7 @@ const products = {
 const contact = {
   route: "/contact/",
   title: "Contact & Book | Lakme Salon Ballia, Naya Chowk",
-  description: "Book at Lakme Salon Ballia on WhatsApp or call +91 99361 69093. Opposite Ramlila Maidan, Naya Chowk, Ballia 277001. Open daily 10 am to 8 pm.",
+  description: "Book at Lakme Salon Ballia on WhatsApp or call +91 99361 69093. Opposite Ramlila Maidan, Naya Chowk, Ballia 277001. Open daily 10 am to 10:30 pm.",
   og: "contact",
   ld: [K.ld, { "@context": "https://schema.org", "@type": "ContactPage", about: { "@id": "https://bestsalonballia.in/#salon" } }],
   body: `

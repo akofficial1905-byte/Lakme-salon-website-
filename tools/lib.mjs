@@ -106,7 +106,7 @@ export function salonLD() {
     address: { "@type": "PostalAddress", streetAddress: biz.street, addressLocality: biz.locality, addressRegion: biz.region, postalCode: biz.postalCode, addressCountry: biz.country },
     geo: { "@type": "GeoCoordinates", latitude: biz.lat, longitude: biz.lng },
     hasMap: biz.maps,
-    openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "10:00", closes: "20:00" }],
+    openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "10:00", closes: "22:30" }],
     areaServed: biz.areas.map((a) => ({ "@type": "Place", name: a + (a.includes("Ballia") ? "" : ", Ballia") })),
     sameAs: [biz.instagram, biz.youtube, biz.maps, biz.justdial, biz.facebook].filter(Boolean),
     knowsAbout: ["Bridal makeup", "HD makeup", "Airbrush makeup", "Engagement makeup", "Keratin treatment", "Hair smoothening", "Hair botox", "Nanoplastia", "Hair colour", "Balayage", "HydraFacial", "O3+ facial", "Waxing", "Nail extensions", "Men's grooming"],

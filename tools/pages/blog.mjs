@@ -54,7 +54,7 @@ ${visit}
     ["Which is the best salon in Ballia?", `It depends on the service, but look for real client photos, published prices, professional brands and a strong Google rating. ${biz.name} at Naya Chowk is rated ${biz.rating.value}/5 from ${biz.rating.count} reviews.`],
     ["Is there a unisex salon in Ballia?", `Yes. ${biz.name} at Naya Chowk is a unisex salon with separate women's and men's sections.`],
     ["What is the price of a haircut in Ballia?", `At our salon a men's haircut is ${inr(200)} and a women's haircut is ${inr(499)} on the current offer.`],
-    ["Which salon in Ballia is open on Sunday?", `${biz.name} is open every day including Sunday, 10 am to 8 pm.`],
+    ["Which salon in Ballia is open on Sunday?", `${biz.name} is open every day including Sunday, 10 am to 10:30 pm.`],
   ],
 });
 
