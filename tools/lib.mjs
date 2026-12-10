@@ -56,7 +56,7 @@ export function header(route) {
 <a class="btn btn-gold head-cta" href="${wa("Hi, I would like to book makeup for my function on: ")}" target="_blank" rel="noopener">Book makeup now</a>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span aria-hidden="true"></span>Menu</button>
 </div>
-<nav class="menu" id="menu" aria-label="Mobile">${`<a href="/">Home</a>` + NAV.map(([h, t]) => `<a href="${h}">${t}</a>`).join("")}<a href="/mens-salon-ballia/">Men's salon &amp; prices</a><a href="/premium-products/">Premium products</a><div class="btns">${waBtn()}${callBtn("Call now", "btn-gold")}</div></nav>
+<nav class="menu" id="menu" aria-label="Mobile">${`<a href="/">Home</a>` + NAV.map(([h, t]) => `<a href="${h}">${t}</a>`).join("")}<a href="/hair-salon-ballia/">Hair salon</a><a href="/makeup-artist-ballia/">Makeup artist</a><a href="/mens-salon-ballia/">Men's salon &amp; prices</a><a href="/premium-products/">Premium products</a><div class="btns">${waBtn()}${callBtn("Call now", "btn-gold")}</div></nav>
 </header>`;
 }
 
@@ -66,7 +66,7 @@ export function footer() {
 <div><img src="/img/lakmee-salon-ballia-logo-white.png" alt="${biz.name}" width="180" height="${Math.round(media.logo.light.h / 2)}" loading="lazy"><p class="muted" style="margin-top:16px;max-width:34ch">${biz.tagline}. Run by ${biz.owner} since ${biz.founded}. Walk-ins welcome; appointments recommended for bridal and hair treatments.</p></div>
 <div><p class="foot-h">Visit</p><address style="font-style:normal" class="muted"><strong style="color:var(--on-dark)">${biz.name}</strong><br>${biz.street},<br>${biz.locality}, ${biz.region} ${biz.postalCode}</address><p style="margin-top:10px"><a href="${biz.maps}" target="_blank" rel="noopener">Get directions →</a></p></div>
 <div><p class="foot-h">Hours &amp; contact</p><ul><li class="muted">${biz.hours}</li><li><a href="${tel}">${biz.phoneDisplay}</a></li><li><a href="${wa()}" target="_blank" rel="noopener">WhatsApp us</a></li><li><a href="${biz.instagram}" target="_blank" rel="noopener">Instagram</a></li><li><a href="${biz.youtube}" target="_blank" rel="noopener">YouTube</a></li><li><a href="${biz.maps}" target="_blank" rel="noopener">Google reviews</a></li><li><a href="${biz.reviewUrl}" target="_blank" rel="noopener">Write a review</a></li></ul></div>
-<div><p class="foot-h">Explore</p><ul>${[["/services/", "Services & price list"], ["/bridal-makeup/", "Bridal & engagement makeup"], ["/premium-products/", "Premium products"], ["/offers/", "Offers"], ["/gallery/", "Gallery"], ["/blog/", "Beauty blog"], ["/about/", "About us"], ["/contact/", "Contact & booking"]].map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join("")}</ul></div>
+<div><p class="foot-h">Explore</p><ul>${[["/services/", "Services & price list"], ["/bridal-makeup/", "Bridal & engagement makeup"], ["/makeup-artist-ballia/", "Makeup artist in Ballia"], ["/hair-salon-ballia/", "Hair salon: keratin & colour"], ["/premium-products/", "Premium products"], ["/offers/", "Offers"], ["/gallery/", "Gallery"], ["/blog/", "Beauty blog"], ["/about/", "About us"], ["/contact/", "Contact & booking"]].map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join("")}</ul></div>
 </div>
 <div class="foot-base"><span>© <span data-year>2026</span> ${biz.name}. All rights reserved.</span><span>Brand names mentioned belong to their respective owners.</span></div>
 </div></footer>
