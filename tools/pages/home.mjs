@@ -134,6 +134,7 @@ export default {
   <div class="sec-head">
    <div class="rating-big"><b>${biz.rating.value}</b><div><span class="stars" aria-hidden="true">★★★★★</span><h2 id="rev" style="font-size:clamp(1.8rem,4vw,2.6rem);margin:6px 0 0">Lakme Salon Ballia reviews</h2></div></div>
    <p style="color:var(--on-dark-muted)">${biz.rating.count} Google reviews. <a class="link" style="color:var(--gold)" href="${biz.maps}" target="_blank" rel="noopener">Read them on Google</a></p>
+   <div class="btns"><a class="btn btn-gold" href="${biz.reviewUrl}" target="_blank" rel="noopener">★ Write a Google review</a></div>
   </div>
   <div class="reviews">
    ${reviews.slice(0, 6).map((r) => `<figure class="review"><span class="stars" aria-label="${r.stars} out of 5 stars">${"★".repeat(r.stars)}${"☆".repeat(5 - r.stars)}</span><blockquote>“${r.text}”</blockquote><figcaption>${r.name} · Google review</figcaption></figure>`).join("")}
@@ -153,7 +154,9 @@ export default {
     <dt>Phone</dt><dd><a href="tel:${biz.phoneE164}">${biz.phoneDisplay}</a> (call or WhatsApp)</dd>
     <dt>Serving</dt><dd>${biz.areas.slice(0, 10).join(", ")} and nearby</dd>
    </dl>
-   <p style="margin-top:22px"><a class="link" href="/contact/">Map, directions and booking form</a></p>
+   <iframe class="map" style="margin-top:22px" title="Map showing ${biz.name} at Naya Chowk, Ballia" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Lakme%20Salon%20Ballia%2C%20Naya%20Chowk%2C%20Ballia&ll=${biz.lat},${biz.lng}&z=17&output=embed" width="600" height="450"></iframe>
+   <div class="btns"><a class="btn" href="${biz.maps}" target="_blank" rel="noopener">Get directions</a><a class="btn btn-ghost" href="${biz.reviewUrl}" target="_blank" rel="noopener">Write a Google review</a></div>
+   <p style="margin-top:14px"><a class="link" href="/contact/">Booking form and full contact details</a></p>
   </div>
  </div>
 </section>

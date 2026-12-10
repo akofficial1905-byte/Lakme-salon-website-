@@ -150,7 +150,7 @@ const contact = {
    <dt>Hours</dt><dd>${biz.hours}</dd>
    <dt>Instagram</dt><dd><a href="${biz.instagram}" target="_blank" rel="noopener">@lakmeesalonballia</a></dd>
   </dl>
-  <div class="btns"><a class="btn" href="${biz.maps}" target="_blank" rel="noopener">Get directions</a></div>
+  <div class="btns"><a class="btn" href="${biz.maps}" target="_blank" rel="noopener">Get directions</a><a class="btn btn-ghost" href="${biz.reviewUrl}" target="_blank" rel="noopener">Write a Google review</a></div>
  </div>
  <div>
   <iframe class="map" title="Map showing ${biz.name} at Naya Chowk, Ballia" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Lakme%20Salon%20Ballia%2C%20Naya%20Chowk%2C%20Ballia&ll=${biz.lat},${biz.lng}&z=17&output=embed" width="600" height="450"></iframe>
