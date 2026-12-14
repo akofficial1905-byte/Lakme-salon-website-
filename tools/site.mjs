@@ -22,7 +22,7 @@ export const biz = {
   hoursShort: "Open daily 10 am – 10:30 pm",
   founded: "2019",
   owner: "Rashmi Kumari",
-  rating: { value: "4.8", count: 113, source: "Google" },
+  rating: { value: "4.8", count: 97, source: "Google" },
   maps: "https://maps.google.com/?cid=247982968376027844",
   reviewUrl: "https://g.page/r/CcRqZiQyA3EDEBM/review",
   gbpShare: "https://share.google/Yxs1YYs9I5I3xw5js",
